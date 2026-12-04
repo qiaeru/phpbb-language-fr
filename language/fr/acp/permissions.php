@@ -75,7 +75,7 @@ $lang = array_merge($lang, [
 
 	'ACL_NO'           => 'Non',
 	'ACL_VIEW'         => 'Consultation des permissions',
-	'ACL_VIEW_EXPLAIN' => 'Depuis cette page, vous pouvez consulter toutes les permissions effectives de l’utilisateur ou du groupe sélectionné. Un rectangle rouge indique les permissions qu’il n’a pas ; un rectangle vert, celles qu’il a.',
+	'ACL_VIEW_EXPLAIN' => 'Depuis cette page, vous pouvez consulter toutes les permissions effectives de l’utilisateur ou du groupe sélectionné. Un carré rouge indique les permissions qu’il n’a pas ; un carré vert, celles qu’il a.',
 	'ACL_YES'          => 'Oui',
 
 	'ACP_ADMINISTRATORS_EXPLAIN'              => 'Depuis cette page, vous pouvez attribuer les permissions des administrateurs à des utilisateurs et des groupes d’utilisateurs, qui pourront alors accéder au panneau de contrôle d’administration.',
@@ -174,7 +174,7 @@ $lang = array_merge($lang, [
 	'ROLE_FORUM_STANDARD'      => 'Accès standard',
 	'ROLE_FORUM_NEW_MEMBER'    => 'Accès des utilisateurs nouvellement inscrits',
 	'ROLE_MOD_FULL'            => 'Modérateur aux pleins pouvoirs',
-	'ROLE_MOD_QUEUE'           => 'Modérateur suppléant',
+	'ROLE_MOD_QUEUE'           => 'Modérateur de la file d’attente',
 	'ROLE_MOD_SIMPLE'          => 'Modérateur simple',
 	'ROLE_MOD_STANDARD'        => 'Modérateur standard',
 	'ROLE_USER_FULL'           => 'Toutes les fonctionnalités',
@@ -189,7 +189,7 @@ $lang = array_merge($lang, [
 	'ROLE_DESCRIPTION_ADMIN_STANDARD'      => 'Peut accéder à la plupart des fonctionnalités des administrateurs mais ne peut pas modifier les options relatives au système et au serveur.',
 	'ROLE_DESCRIPTION_ADMIN_USERGROUP'     => 'Peut gérer les utilisateurs et les groupes d’utilisateurs (gestion des permissions, des paramètres, des bannissements et des rangs).',
 	'ROLE_DESCRIPTION_FORUM_BOT'           => 'Il est recommandé d’attribuer ce rôle aux robots des moteurs de recherche.',
-	'ROLE_DESCRIPTION_FORUM_FULL'          => 'Peut utiliser toutes les fonctionnalités du forum, dont la publication d’annonces et de notes. Peut également ignorer la limitation de flood.<br>Il n’est pas recommandé d’attribuer ce rôle aux utilisateurs ordinaires.',
+	'ROLE_DESCRIPTION_FORUM_FULL'          => 'Peut utiliser toutes les fonctionnalités du forum, dont la publication d’annonces et de notes. Peut également ignorer la limite de flood.<br>Il n’est pas recommandé d’attribuer ce rôle aux utilisateurs ordinaires.',
 	'ROLE_DESCRIPTION_FORUM_LIMITED'       => 'Peut utiliser certaines fonctionnalités du forum mais ne peut ni importer de pièces jointes ni insérer d’icônes dans les messages.',
 	'ROLE_DESCRIPTION_FORUM_LIMITED_POLLS' => 'Similaire à l’accès limité, mais peut également créer des sondages.',
 	'ROLE_DESCRIPTION_FORUM_NOACCESS'      => 'Ne peut ni consulter ni accéder au forum.',
@@ -202,11 +202,11 @@ $lang = array_merge($lang, [
 	'ROLE_DESCRIPTION_MOD_QUEUE'           => 'Ne peut utiliser que la file d’attente de modération pour valider et modifier des messages.',
 	'ROLE_DESCRIPTION_MOD_SIMPLE'          => 'Ne peut effectuer que les opérations de base liées aux sujets et ne peut ni envoyer d’avertissements ni accéder à la file d’attente de modération.',
 	'ROLE_DESCRIPTION_MOD_STANDARD'        => 'Peut utiliser la plupart des outils liés à la modération mais ne peut ni bannir d’utilisateurs ni modifier l’auteur d’un message.',
-	'ROLE_DESCRIPTION_USER_FULL'           => 'Peut utiliser toutes les fonctionnalités du forum qui sont disponibles aux utilisateurs, dont la possibilité de modifier son nom d’utilisateur et d’ignorer la limitation de flood.<br>Il n’est pas recommandé d’attribuer ce rôle.',
+	'ROLE_DESCRIPTION_USER_FULL'           => 'Peut utiliser toutes les fonctionnalités du forum qui sont disponibles aux utilisateurs, dont la possibilité de modifier son nom d’utilisateur et d’ignorer la limite de flood.<br>Il n’est pas recommandé d’attribuer ce rôle.',
 	'ROLE_DESCRIPTION_USER_LIMITED'        => 'Peut accéder à certaines fonctionnalités des utilisateurs, mais ne peut pas importer de pièces jointes, ni envoyer d’e-mails ou de messages instantanés.',
 	'ROLE_DESCRIPTION_USER_NOAVATAR'       => 'Ne peut accéder qu’à un ensemble de fonctionnalités limité et n’est pas autorisé à utiliser la fonctionnalité des avatars.',
 	'ROLE_DESCRIPTION_USER_NOPM'           => 'Ne peut accéder qu’à un ensemble de fonctionnalités limité et n’est pas autorisé à utiliser les fonctionnalités de la messagerie privée.',
-	'ROLE_DESCRIPTION_USER_STANDARD'       => 'Peut accéder à la plupart des fonctionnalités des utilisateurs mais ne peut ni modifier son nom d’utilisateur ni ignorer la limitation de flood.',
+	'ROLE_DESCRIPTION_USER_STANDARD'       => 'Peut accéder à la plupart des fonctionnalités des utilisateurs mais ne peut ni modifier son nom d’utilisateur ni ignorer la limite de flood.',
 	'ROLE_DESCRIPTION_USER_NEW_MEMBER'     => 'Ce rôle est destiné aux membres du groupe des utilisateurs nouvellement inscrits. Il contient des permissions « JAMAIS » qui bloquent certaines fonctionnalités pour les nouveaux membres.',
 
 	'ROLE_DESCRIPTION_EXPLAIN' => 'Saisissez une brève explication du rôle. Le texte saisi ici sera également affiché sur la page des permissions.',
@@ -275,7 +275,7 @@ $lang = array_merge($lang, [
 
 	'USERS_NOT_ASSIGNED'        => 'Aucun utilisateur n’est assigné à ce rôle',
 	'USER_IS_MEMBER_OF_DEFAULT' => 'est membre des groupes d’utilisateurs prédéfinis suivants',
-	'USER_IS_MEMBER_OF_CUSTOM'  => 'est membre des groupes d’utilisateurs suivants',
+	'USER_IS_MEMBER_OF_CUSTOM'  => 'est membre des groupes d’utilisateurs suivants, définis par un administrateur',
 
 	'VIEW_ASSIGNED_ITEMS' => 'Consulter les éléments assignés',
 	'VIEW_LOCAL_PERMS'    => 'Permissions locales',
@@ -283,5 +283,5 @@ $lang = array_merge($lang, [
 	'VIEW_PERMISSIONS'    => 'Consulter les permissions',
 
 	'WRONG_PERMISSION_TYPE'           => 'Le type de permission est incorrect.',
-	'WRONG_PERMISSION_SETTING_FORMAT' => 'Le traitement des paramètres des permissions a échoué : ils sont enregistrés dans un format incorrect.',
+	'WRONG_PERMISSION_SETTING_FORMAT' => 'Le traitement des paramètres des permissions a échoué : leur format est incorrect.',
 ]);

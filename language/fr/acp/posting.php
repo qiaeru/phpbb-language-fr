@@ -62,7 +62,7 @@ $lang = array_merge($lang, [
 	'BBCODE_TAG_DEF_TOO_LONG' => 'La définition de la balise est trop longue, raccourcissez-la.',
 	'BBCODE_USAGE'            => 'Structure du BBCode',
 	'BBCODE_USAGE_EXAMPLE'    => '[highlight={COLOR}]{TEXT}[/highlight]<br><br>[font={SIMPLETEXT1}]{SIMPLETEXT2}[/font]',
-	'BBCODE_USAGE_EXPLAIN'    => 'Saisissez la structure du BBCode que vos utilisateurs devront respecter. Remplacez les variables par les jetons correspondants (%svoir ci-dessous%s).',
+	'BBCODE_USAGE_EXPLAIN'    => 'Saisissez la structure du BBCode que vos utilisateurs devront respecter. Remplacez les variables par les chaînes de symboles correspondantes (%svoir ci-dessous%s).',
 
 	'EXAMPLE'  => 'Exemple :',
 	'EXAMPLES' => 'Exemples :',
@@ -238,7 +238,7 @@ $lang = array_merge($lang, [
 
 // Ranks
 $lang = array_merge($lang, [
-	'ACP_RANKS_EXPLAIN' => 'Depuis cette page, vous pouvez consulter, ajouter, modifier et supprimer les rangs des utilisateurs. Vous pouvez aussi créer des rangs personnalisés à attribuer depuis la page de gestion des utilisateurs.',
+	'ACP_RANKS_EXPLAIN' => 'Depuis cette page, vous pouvez consulter, ajouter, modifier et supprimer les rangs des utilisateurs. Vous pouvez aussi créer des rangs spéciaux à attribuer depuis la page de gestion des utilisateurs.',
 	'ADD_RANK'          => 'Ajouter un nouveau rang',
 
 	'MUST_SELECT_RANK' => 'Vous devez sélectionner un rang.',
@@ -287,7 +287,7 @@ $lang = array_merge($lang, [
 
 	'NO_REASON'                => 'La raison est introuvable.',
 	'NO_REASON_INFO'           => 'Saisissez le titre et la description de cette raison.',
-	'NO_REMOVE_DEFAULT_REASON' => 'Vous ne pouvez pas supprimer la raison par défaut « Divers ».',
+	'NO_REMOVE_DEFAULT_REASON' => 'Vous ne pouvez pas supprimer la raison par défaut « Autre ».',
 
 	'REASON_ADD'              => 'Ajouter une raison',
 	'REASON_ADDED'            => 'La raison a été ajoutée.',

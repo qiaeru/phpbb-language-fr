@@ -38,7 +38,7 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, [
 	'ACP_FILES'                  => 'Fichiers de langue de l’administration',
-	'ACP_LANGUAGE_PACKS_EXPLAIN' => 'Depuis cette page, vous pouvez installer, modifier et supprimer les langues de votre forum. La langue par défaut est signalée par un astérisque « * ».',
+	'ACP_LANGUAGE_PACKS_EXPLAIN' => 'Depuis cette page, vous pouvez installer ou supprimer les langues de votre forum. La langue par défaut est signalée par un astérisque « * ».',
 
 	'DELETE_LANGUAGE_CONFIRM' => 'Voulez-vous vraiment supprimer la langue « %s » ?',
 
@@ -53,7 +53,7 @@ $lang = array_merge($lang, [
 	'LANGUAGE_PACK_ISO'               => 'ISO',
 	'LANGUAGE_PACK_LOCALNAME'         => 'Nom local',
 	'LANGUAGE_PACK_NAME'              => 'Nom',
-	'LANGUAGE_PACK_NOT_EXIST'         => 'La langue est introuvable.',
+	'LANGUAGE_PACK_NOT_EXIST'         => 'La langue sélectionnée est introuvable.',
 	'LANGUAGE_PACK_USED_BY'           => 'Utilisée par (robots compris)',
 	'LANGUAGE_VARIABLE'               => 'Variable de langue',
 	'LANG_AUTHOR'                     => 'Auteur de la langue',

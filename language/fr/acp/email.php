@@ -38,16 +38,16 @@ if (empty($lang) || !is_array($lang))
 
 // Email settings
 $lang = array_merge($lang, [
-	'ACP_MASS_EMAIL_EXPLAIN' => 'Depuis cette page, vous pouvez envoyer un e-mail à tous les utilisateurs ou à ceux d’un groupe spécifique qui acceptent les e-mails de masse. Un e-mail est envoyé à l’adresse d’administration indiquée, et chaque destinataire en reçoit une copie carbone invisible (Cci). La configuration par défaut limite à 20 destinataires par e-mail ; au-delà, plusieurs e-mails sont envoyés. Plus il y a de destinataires, plus l’opération est longue. L’envoi en masse peut prendre un certain temps : ne quittez pas la page avant la fin de l’opération.',
+	'ACP_MASS_EMAIL_EXPLAIN' => 'Depuis cette page, vous pouvez envoyer un e-mail à tous les utilisateurs ou à ceux d’un groupe spécifique qui acceptent les e-mails de masse. Un e-mail est envoyé à l’adresse e-mail d’administration indiquée, et chaque destinataire en reçoit une copie carbone invisible (Cci). La configuration par défaut limite à 20 destinataires par e-mail ; au-delà, plusieurs e-mails sont envoyés. Plus il y a de destinataires, plus l’opération est longue. L’envoi en masse peut prendre un certain temps : ne quittez pas la page avant la fin de l’opération, qu’un message vous signalera.',
 	'ALL_USERS'              => 'Tous les utilisateurs',
 
 	'COMPOSE' => 'Rédiger',
 
-	'EMAIL_SEND_ERROR' => 'L’envoi de l’e-mail a échoué. Pour plus d’informations, consultez l’%shistorique des erreurs%s.',
+	'EMAIL_SEND_ERROR' => 'L’envoi de l’e-mail a rencontré une ou plusieurs erreurs. Pour plus d’informations, consultez l’%shistorique des erreurs%s.',
 	'EMAIL_SENT'       => 'Le message a été envoyé.',
 	'EMAIL_SENT_QUEUE' => 'Le message a été placé en file d’attente et sera envoyé plus tard.',
 
-	'LOG_SESSION' => 'Enregistrer la session d’envoi d’e-mail dans l’historique des erreurs critiques',
+	'LOG_SESSION' => 'Enregistrer la session d’envoi d’e-mail dans l’historique des erreurs',
 
 	'SEND_IMMEDIATELY'      => 'Envoyer immédiatement',
 	'SEND_TO_GROUP'         => 'Envoyer à un groupe d’utilisateurs',
@@ -55,7 +55,7 @@ $lang = array_merge($lang, [
 	'SEND_TO_USERS_EXPLAIN' => 'Les noms d’utilisateurs indiqués ici remplacent le groupe sélectionné dans le menu ci-dessus. Saisissez chaque nom d’utilisateur sur une nouvelle ligne.',
 
 	'MAIL_BANNED'          => 'Envoyer l’e-mail aux utilisateurs bannis',
-	'MAIL_BANNED_EXPLAIN'  => 'Si cette option est activée, les membres bannis d’un groupe destinataire d’un e-mail de masse le recevront également.',
+	'MAIL_BANNED_EXPLAIN'  => 'Si cette option est activée, les utilisateurs bannis recevront également l’e-mail de masse envoyé à un groupe.',
 	'MAIL_HIGH_PRIORITY'   => 'Élevée',
 	'MAIL_LOW_PRIORITY'    => 'Faible',
 	'MAIL_NORMAL_PRIORITY' => 'Normale',

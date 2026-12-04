@@ -56,13 +56,13 @@ $lang = array_merge($lang, [
 	'DOWNLOAD_BACKUP'        => 'Télécharger la sauvegarde',
 
 	'FILE_TYPE'       => 'Type de fichier',
-	'FILE_WRITE_FAIL' => 'Le répertoire de stockage est en lecture seule. Modifiez ses droits pour autoriser l’écriture par votre serveur.',
+	'FILE_WRITE_FAIL' => 'Impossible d’écrire le fichier dans le répertoire de stockage.',
 	'FULL_BACKUP'     => 'Complète',
 
 	'RESTORE_FAILURE'         => 'Le fichier de sauvegarde semble corrompu.',
 	'RESTORE_OPTIONS'         => 'Options de restauration',
 	'RESTORE_SELECTED_BACKUP' => 'Voulez-vous vraiment restaurer cette sauvegarde ?',
-	'RESTORE_SUCCESS'         => 'La base de données a été restaurée.<br><br>Votre forum est désormais dans l’état de la dernière sauvegarde.',
+	'RESTORE_SUCCESS'         => 'La base de données a été restaurée.<br><br>Votre forum devrait être revenu à l’état où il se trouvait au moment de la sauvegarde.',
 
 	'SELECT_ALL'         => 'Tout sélectionner',
 	'SELECT_FILE'        => 'Sélectionner un fichier',

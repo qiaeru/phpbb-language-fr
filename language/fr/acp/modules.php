@@ -39,7 +39,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, [
 	'ACP_MODULE_MANAGEMENT_EXPLAIN' => 'Depuis cette page, vous pouvez gérer les modules. Le panneau de contrôle d’administration utilise une structure à trois niveaux (Catégorie → Catégorie → Module) tandis que les autres panneaux n’en ont que deux (Catégorie → Module). Cette structure doit être conservée. Attention : vous risquez de perdre l’accès à l’administration si vous désactivez ou supprimez les modules qui gèrent les modules eux-mêmes.',
 	'ADD_MODULE'                    => 'Ajouter un module',
-	'ADD_MODULE_CONFIRM'            => 'Voulez-vous vraiment ajouter ce module ?',
+	'ADD_MODULE_CONFIRM'            => 'Voulez-vous vraiment ajouter ce module avec le mode sélectionné ?',
 	'ADD_MODULE_TITLE'              => 'Ajouter un module',
 
 	'CANNOT_REMOVE_MODULE'  => 'Impossible de supprimer le module : il contient des sous-modules. Supprimez ou déplacez tous les sous-modules avant de poursuivre.',

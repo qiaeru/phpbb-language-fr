@@ -130,7 +130,7 @@ $lang = array_merge($lang, [
 	'ACP_MANAGE_EXTENSIONS' => 'Gérer les extensions des pièces jointes',
 	'ACP_MANAGE_FORUMS'     => 'Gérer les forums',
 	'ACP_MANAGE_RANKS'      => 'Gérer les rangs',
-	'ACP_MANAGE_REASONS'    => 'Gérer les signalements et raisons',
+	'ACP_MANAGE_REASONS'    => 'Gérer les raisons de signalement et de refus',
 	'ACP_MANAGE_USERS'      => 'Gérer les utilisateurs',
 	'ACP_MASS_EMAIL'        => 'E-mail de masse',
 	'ACP_MESSAGES'          => 'Messages',
@@ -156,7 +156,7 @@ $lang = array_merge($lang, [
 	'ACP_QUICK_ACCESS' => 'Accès rapide',
 
 	'ACP_RANKS'             => 'Rangs',
-	'ACP_REASONS'           => 'Signalements et raisons',
+	'ACP_REASONS'           => 'Raisons de signalement et de refus',
 	'ACP_REGISTER_SETTINGS' => 'Paramètres des inscriptions',
 
 	'ACP_RESTORE' => 'Restaurer',
@@ -227,7 +227,7 @@ $lang = array_merge($lang, [
 
 	'BACK' => 'Retour',
 
-	'CONTAINER_EXCEPTION' => 'La construction du conteneur a échoué à cause d’une extension installée. Par mesure de sécurité, toutes les extensions ont été temporairement désactivées. Essayez de vider le cache de votre forum. Toutes les extensions seront automatiquement réactivées lorsque cette erreur de conteneur sera corrigée. Si cette erreur persiste, demandez de l’aide sur <a href="https://www.phpbb.com/support">notre site web</a> (en anglais).',
+	'CONTAINER_EXCEPTION' => 'La construction du conteneur a échoué à cause d’une extension installée. Toutes les extensions ont donc été temporairement désactivées. Essayez de vider le cache de votre forum. Toutes les extensions seront automatiquement réactivées lorsque cette erreur de conteneur sera corrigée. Si cette erreur persiste, demandez de l’aide sur <a href="https://www.phpbb.com/support">notre site web</a> (en anglais).',
 	'EXCEPTION'           => 'Exception',
 
 	'COLOUR_SWATCH' => 'Palette de couleurs web',
@@ -265,10 +265,10 @@ $lang = array_merge($lang, [
 	'IP_HOSTNAME' => 'Adresses IP ou noms d’hôtes',
 
 	'LATEST_VERSION'             => 'Dernière version',
-	'LOAD_NOTIFICATIONS'         => 'Activer les notifications',
+	'LOAD_NOTIFICATIONS'         => 'Afficher les notifications',
 	'LOAD_NOTIFICATIONS_EXPLAIN' => 'La liste des notifications sera affichée sur toutes les pages du forum (généralement en haut).',
 	'LOGGED_IN_AS'               => 'Session ouverte en tant que :',
-	'LOGIN_ADMIN'                => 'Vous devez vous reconnecter pour administrer le forum.',
+	'LOGIN_ADMIN'                => 'Connectez-vous pour administrer le forum.',
 	'LOGIN_ADMIN_CONFIRM'        => 'Vous devez vous reconnecter pour administrer le forum.',
 	'LOGIN_ADMIN_SUCCESS'        => 'Votre authentification a réussi. Le panneau de contrôle d’administration va s’afficher.',
 	'LOOK_UP_FORUM'              => 'Sélectionner un forum',
@@ -368,9 +368,9 @@ $lang = array_merge($lang, [
 	'DATABASE_SIZE'        => 'Taille de la base de données',
 
 	// Enviroment configuration checks, mbstring related
-	'ERROR_MBSTRING_FUNC_OVERLOAD'                => 'La fonction de surcharge n’est pas correctement configurée',
+	'ERROR_MBSTRING_FUNC_OVERLOAD'                => 'La surcharge des fonctions n’est pas correctement configurée',
 	'ERROR_MBSTRING_FUNC_OVERLOAD_EXPLAIN'        => 'La variable « mbstring.func_overload » doit être réglée sur « 0 » ou « 4 ». Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
-	'ERROR_MBSTRING_ENCODING_TRANSLATION'         => 'L’encodage des caractères transparents n’est pas correctement configuré',
+	'ERROR_MBSTRING_ENCODING_TRANSLATION'         => 'L’encodage transparent des caractères n’est pas correctement configuré',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN' => 'La variable « mbstring.encoding_translation » doit être réglée sur « 0 ». Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
 	'ERROR_MBSTRING_HTTP_INPUT'                   => 'La conversion des caractères d’entrée HTTP n’est pas correctement configurée',
 	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'           => 'La variable « mbstring.http_input » doit être laissée vide ou définie sur UTF-8. Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
@@ -404,7 +404,7 @@ $lang = array_merge($lang, [
 
 	'PURGE_SESSIONS'         => 'Vider toutes les sessions',
 	'PURGE_SESSIONS_CONFIRM' => 'Voulez-vous vraiment vider toutes les sessions ? Tous les utilisateurs seront déconnectés.',
-	'PURGE_SESSIONS_EXPLAIN' => 'Toutes les sessions seront supprimées et tous les utilisateurs seront déconnectés.',
+	'PURGE_SESSIONS_EXPLAIN' => 'La table des sessions sera vidée, ce qui déconnectera tous les utilisateurs.',
 	'PURGE_SESSIONS_SUCCESS' => 'Les sessions ont été vidées.',
 
 	'RESET_DATE'                  => 'Réinitialiser la date d’ouverture du forum',
@@ -452,7 +452,7 @@ $lang = array_merge($lang, [
 	'VIEW_INACTIVE_USERS'          => 'Consulter la liste des utilisateurs inactifs',
 
 	'WELCOME_PHPBB'   => 'Bienvenue sur phpBB',
-	'WRITABLE_CONFIG' => 'Les droits d’accès en écriture de votre fichier de configuration « config.php » sont actuellement publics. Nous vous recommandons fortement de les modifier en 640 via la commande « <a href="https://fr.wikipedia.org/wiki/Chmod">chmod</a> 640 config.php », ou en 644 si nécessaire.', //fr.wikipedia.org/wiki/Chmod">chmod</a> 640 config.php », ou, le cas échéant, en 644.',
+	'WRITABLE_CONFIG' => 'Votre fichier de configuration « config.php » est actuellement accessible en écriture à tous. Nous vous recommandons fortement de modifier ses droits en 640 via la commande « <a href="https://fr.wikipedia.org/wiki/Chmod">chmod</a> 640 config.php », ou au minimum en 644.', //fr.wikipedia.org/wiki/Chmod">chmod</a> 640 config.php », ou, le cas échéant, en 644.',
 ]);
 
 // Inactive Users
@@ -565,9 +565,9 @@ $lang = array_merge($lang, [
 	'LOG_CONFIG_AUTH'         => '<strong>Modification des paramètres d’authentification</strong>',
 	'LOG_CONFIG_AVATAR'       => '<strong>Modification des paramètres des avatars</strong>',
 	'LOG_CONFIG_COOKIE'       => '<strong>Modification des paramètres des cookies</strong>',
-	'LOG_CONFIG_EMAIL'        => '<strong>Modification des paramètres de la messagerie e-mail</strong>',
+	'LOG_CONFIG_EMAIL'        => '<strong>Modification des paramètres des e-mails</strong>',
 	'LOG_CONFIG_FEATURES'     => '<strong>Modification des fonctionnalités du forum</strong>',
-	'LOG_CONFIG_LOAD'         => '<strong>Modification des paramètres de la charge du système</strong>',
+	'LOG_CONFIG_LOAD'         => '<strong>Modification des paramètres de la charge</strong>',
 	'LOG_CONFIG_MESSAGE'      => '<strong>Modification des paramètres de la messagerie privée</strong>',
 	'LOG_CONFIG_POST'         => '<strong>Modification des paramètres de la publication</strong>',
 	'LOG_CONFIG_REGISTRATION' => '<strong>Modification des paramètres des inscriptions</strong>',
@@ -726,9 +726,9 @@ $lang = array_merge($lang, [
 	'LOG_RANK_REMOVED' => '<strong>Suppression d’un rang</strong><br>» %s',
 	'LOG_RANK_UPDATED' => '<strong>Mise à jour d’un rang</strong><br>» %s',
 
-	'LOG_REASON_ADDED'   => '<strong>Ajout d’un signalement ou d’une raison</strong><br>» %s',
-	'LOG_REASON_REMOVED' => '<strong>Suppression d’un signalement ou d’une raison</strong><br>» %s',
-	'LOG_REASON_UPDATED' => '<strong>Mise à jour d’un signalement ou d’une raison</strong><br>» %s',
+	'LOG_REASON_ADDED'   => '<strong>Ajout d’une raison de signalement ou de refus</strong><br>» %s',
+	'LOG_REASON_REMOVED' => '<strong>Suppression d’une raison de signalement ou de refus</strong><br>» %s',
+	'LOG_REASON_UPDATED' => '<strong>Mise à jour d’une raison de signalement ou de refus</strong><br>» %s',
 
 	'LOG_REFERER_INVALID'     => '<strong>Échec de la validation du référent</strong><br>»Le référent était « %1$s ». La requête a été rejetée et la session a été interrompue.',
 	'LOG_RESET_DATE'          => '<strong>Réinitialisation de la date d’ouverture du forum</strong>',
@@ -754,7 +754,7 @@ $lang = array_merge($lang, [
 	'LOG_TEMPLATE_ADD_DB' => '<strong>Ajout d’un nouvel ensemble de modèles à la base de données</strong><br>» %s',
 	// @deprecated 3.1
 	'LOG_TEMPLATE_ADD_FS'        => '<strong>Ajout d’un nouvel ensemble de modèles au système de fichiers</strong><br>» %s',
-	'LOG_TEMPLATE_CACHE_CLEARED' => '<strong>Rafraîchissement de l’ensemble de modèles de %1$s</strong><br>» %2$s',
+	'LOG_TEMPLATE_CACHE_CLEARED' => '<strong>Suppression des versions en cache des fichiers de modèles de l’ensemble %1$s</strong><br>» %2$s',
 	'LOG_TEMPLATE_DELETE'        => '<strong>Suppression d’un ensemble de modèles</strong><br>» %s',
 	'LOG_TEMPLATE_EDIT'          => '<strong>Modification de l’ensemble de modèles de %1$s</strong><br>» %2$s',
 	'LOG_TEMPLATE_EDIT_DETAILS'  => '<strong>Modification des informations d’un ensemble de modèles</strong><br>» %s',

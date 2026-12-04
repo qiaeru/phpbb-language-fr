@@ -37,7 +37,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
-	'ACP_GROUPS_MANAGE_EXPLAIN' => 'Depuis cette page, vous pouvez gérer tous les groupes d’utilisateurs du forum : les créer, les modifier ou les supprimer ; définir leur statut (restreint, privé, invisible…) ; saisir leur nom et leur description ; nommer leurs responsables.',
+	'ACP_GROUPS_MANAGE_EXPLAIN' => 'Depuis cette page, vous pouvez gérer tous les groupes d’utilisateurs du forum : les créer, les modifier ou les supprimer ; définir leur statut (public, privé, invisible) ; saisir leur nom et leur description ; nommer leurs responsables.',
 	'ADD_GROUP_CATEGORY'        => 'Ajouter une catégorie',
 	'ADD_USERS'                 => 'Ajouter des utilisateurs',
 	'ADD_USERS_EXPLAIN'         => 'Ajoutez ici de nouveaux utilisateurs à un groupe. Vous pouvez aussi définir le groupe par défaut des utilisateurs sélectionnés et promouvoir certains membres en responsables. Saisissez chaque nom d’utilisateur sur une nouvelle ligne.',
@@ -56,7 +56,7 @@ $lang = array_merge($lang, [
 	'GROUP_CATEGORY_NAME'     => 'Nom de la catégorie',
 	'GROUP_CLOSED'            => 'Privé',
 	'GROUP_COLOR'             => 'Couleur du groupe',
-	'GROUP_COLOR_EXPLAIN'     => 'Couleur dans laquelle apparaîtront les noms des membres du groupe. Laissez ce champ vide pour conserver la couleur par défaut.',
+	'GROUP_COLOR_EXPLAIN'     => 'Couleur dans laquelle apparaîtront les noms des membres du groupe. Laissez ce champ vide pour conserver la couleur par défaut de l’utilisateur.',
 	'GROUP_CONFIRM_ADD_USERS' => [
 		1 => 'Voulez-vous vraiment ajouter l’utilisateur %2$s au groupe d’utilisateurs ?',
 		2 => 'Voulez-vous vraiment ajouter les utilisateurs %2$s au groupe d’utilisateurs ?',
@@ -143,7 +143,7 @@ $lang = array_merge($lang, [
 	'TEAMPAGE_DISP_FIRST'     => 'Première adhésion uniquement',
 	'TEAMPAGE_EXPLAIN'        => 'Cette liste correspond aux groupes d’utilisateurs qui sont affichés dans la page de l’équipe :',
 	'TEAMPAGE_FORUMS'         => 'Afficher les forums modérés',
-	'TEAMPAGE_FORUMS_EXPLAIN' => 'Si cette option est activée, les modérateurs voient sur leur ligne la liste des forums où ils sont modérateurs. Cette option peut générer une charge importante sur la base de données pour les forums très actifs.',
+	'TEAMPAGE_FORUMS_EXPLAIN' => 'Si cette option est activée, les modérateurs voient sur leur ligne la liste des forums où ils sont modérateurs. Pour les grands forums, cette option peut générer une charge importante sur la base de données.',
 	'TEAMPAGE_MEMBERSHIPS'    => 'Méthode d’affichage des adhésions des utilisateurs',
 	'TEAMPAGE_SETTINGS'       => 'Paramètres de la page de l’équipe',
 	'TOTAL_MEMBERS'           => 'Membres',

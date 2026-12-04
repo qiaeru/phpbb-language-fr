@@ -127,7 +127,7 @@ $lang = array_merge($lang, [
 	'ACL_F_SOFTDELETE'      => 'Peut supprimer ses messages<br><em>Les modérateurs qui peuvent approuver les messages peuvent également restaurer les messages supprimés.</em>',
 	'ACL_F_IGNOREFLOOD'     => 'Peut ignorer la limite de flood',
 	'ACL_F_POSTCOUNT'       => 'Peut augmenter son compteur de messages<br><em>Cette option n’affecte que les nouveaux messages.</em>',
-	'ACL_F_NOAPPROVE'       => 'Peut publier des messages sans validation',
+	'ACL_F_NOAPPROVE'       => 'Peut publier des messages sans approbation',
 
 	'ACL_F_ATTACH'  => 'Peut importer des pièces jointes',
 	'ACL_F_ICONS'   => 'Peut insérer des icônes de sujet et de message',
@@ -157,7 +157,7 @@ $lang = array_merge($lang, [
 	'ACL_M_MERGE' => 'Peut fusionner les sujets',
 
 	'ACL_M_INFO'      => 'Peut consulter les informations sur les messages',
-	'ACL_M_WARN'      => 'Peut envoyer des avertissements',
+	'ACL_M_WARN'      => 'Peut émettre des avertissements',
 	'ACL_M_PM_REPORT' => 'Peut clôturer et supprimer les signalements de messages privés',
 	'ACL_M_BAN'       => 'Peut gérer les bannissements',
 ]);
@@ -179,7 +179,7 @@ $lang = array_merge($lang, [
 	'ACL_A_BBCODE' => 'Peut définir les balises BBCodes',
 	'ACL_A_ATTACH' => 'Peut modifier les paramètres relatifs aux pièces jointes',
 
-	'ACL_A_USER'     => 'Peut gérer les utilisateurs<br><em>Inclut la possibilité de consulter l’agent du navigateur des utilisateurs dans la liste des utilisateurs en ligne.</em>',
+	'ACL_A_USER'     => 'Peut gérer les utilisateurs<br><em>Inclut la possibilité de consulter l’agent utilisateur dans la liste des utilisateurs en ligne.</em>',
 	'ACL_A_USERDEL'  => 'Peut supprimer et délester les utilisateurs',
 	'ACL_A_GROUP'    => 'Peut gérer les groupes d’utilisateurs',
 	'ACL_A_GROUPADD' => 'Peut ajouter de nouveaux groupes d’utilisateurs',
