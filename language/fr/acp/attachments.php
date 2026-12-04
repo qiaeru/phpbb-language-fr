@@ -40,7 +40,7 @@ $lang = array_merge($lang, [
 	'ACP_ATTACHMENT_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez configurer les paramètres relatifs aux pièces jointes et à leurs catégories spéciales.',
 	'ACP_EXTENSION_GROUPS_EXPLAIN'    => 'Depuis cette page, vous pouvez ajouter, supprimer, modifier ou désactiver les groupes d’extensions de pièces jointes. Vous pouvez assigner des catégories spéciales, modifier le mécanisme de téléchargement et définir une icône d’import affichée devant les pièces jointes du groupe.',
 	'ACP_MANAGE_EXTENSIONS_EXPLAIN'   => 'Depuis cette page, vous pouvez gérer les extensions des pièces jointes autorisées à être importées et téléchargées sur votre forum. Pour activer une extension, vous devez vous rendre sur le panneau de gestion des groupes d’extensions. Pour des raisons de sécurité, nous vous recommandons de ne pas autoriser les extensions de langages de programmation (telles que « php », « php3 », « php4 », « phtml », « pl », « cgi », « py », « rb », « asp », « aspx », etc.).',
-	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'  => 'Depuis cette page, vous pouvez consulter les fichiers orphelins : pièces jointes importées et insérées dans des messages qui n’ont jamais été soumis par leur auteur. Vous pouvez les supprimer ou les attacher à des messages existants en saisissant leur identifiant.',
+	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'  => 'Depuis cette page, vous pouvez consulter les fichiers orphelins : pièces jointes importées et insérées dans des messages qui n’ont jamais été soumis par leur auteur. Vous pouvez les supprimer ou les joindre à des messages existants en saisissant l’identifiant du message.',
 	'ADD_EXTENSION'                   => 'Ajouter une extension',
 	'ADD_EXTENSION_GROUP'             => 'Ajouter un groupe d’extensions',
 	'ADMIN_UPLOAD_ERROR'              => 'Impossible de joindre le fichier « %s ».',
@@ -110,7 +110,7 @@ $lang = array_merge($lang, [
 	'IMAGE_LINK_SIZE'              => 'Dimensions maximales des images avant la transformation en lien',
 	'IMAGE_LINK_SIZE_EXPLAIN'      => 'Les images importées en pièces jointes seront affichées comme des liens si elles dépassent les valeurs indiquées dans ces champs. Réglez ces deux valeurs sur « 0 » pour désactiver ce comportement.',
 	'IMAGE_QUALITY'                => 'Qualité des images importées comme pièces jointes (format JPEG uniquement)',
-	'IMAGE_QUALITY_EXPLAIN'        => 'Indiquez une valeur entre 50 % (taille de fichier minimale) et 90 % (qualité maximale). Au-delà de 90 %, la taille de fichier augmente fortement et le réglage est donc désactivé. Ce paramètre n’est pris en compte que si la dimension maximale des images est différente de « 0 px × 0 px ».',
+	'IMAGE_QUALITY_EXPLAIN'        => 'Indiquez une valeur entre 50 % (taille de fichier minimale) et 90 % (qualité maximale). Au-delà de 90 %, la taille de fichier augmente et le réglage est donc désactivé. Ce paramètre n’est pris en compte que si la dimension maximale des images est différente de « 0 px × 0 px ».',
 	'IMAGE_STRIP_METADATA'         => 'Supprimer les métadonnées des images (format JPEG uniquement)',
 	'IMAGE_STRIP_METADATA_EXPLAIN' => 'Supprime les métadonnées EXIF (nom de l’auteur, coordonnées GPS, informations sur l’appareil photographique, etc.). Ce paramètre n’est pris en compte que si la dimension maximale des images est différente de « 0 px × 0 px ».',
 
@@ -127,7 +127,7 @@ $lang = array_merge($lang, [
 	'MODE_PHYSICAL'              => 'Physique',
 
 	'NOT_ALLOWED_IN_PM'         => 'Autorisé uniquement dans les messages',
-	'NOT_ALLOWED_IN_PM_POST'    => 'Interdit',
+	'NOT_ALLOWED_IN_PM_POST'    => 'Non autorisé',
 	'NOT_ASSIGNED'              => 'Non assigné',
 	'NO_ATTACHMENTS'            => 'Aucune pièce jointe n’a été trouvée pour cette période.',
 	'NO_EXT_GROUP'              => 'Aucun',
@@ -167,8 +167,8 @@ $lang = array_merge($lang, [
 	'UPLOADING_FILE_TO'     => 'Import du fichier « %1$s » au message numéro %2$d…',
 	'UPLOAD_DENIED_FORUM'   => 'Vous ne pouvez pas importer de fichiers vers le forum « %s ».',
 	'UPLOAD_DIR'            => 'Répertoire d’import',
-	'UPLOAD_DIR_EXPLAIN'    => 'Répertoire de stockage des pièces jointes. Si vous le modifiez, vous devrez déplacer manuellement toutes les pièces jointes existantes vers ce nouvel emplacement.',
+	'UPLOAD_DIR_EXPLAIN'    => 'Répertoire de stockage des pièces jointes. Si vous le modifiez, vous devrez copier manuellement toutes les pièces jointes existantes vers ce nouvel emplacement.',
 	'UPLOAD_ICON'           => 'Icône d’import',
-	'UPLOAD_NOT_DIR'        => 'Le répertoire d’import est invalide.',
+	'UPLOAD_NOT_DIR'        => 'L’emplacement d’import indiqué n’est pas un répertoire.',
 	'UPLOAD_POST_NOT_EXIST' => 'Le fichier « %1$s » ne peut pas être importé vers le message numéro %2$d car le message n’existe pas.',
 ]);
