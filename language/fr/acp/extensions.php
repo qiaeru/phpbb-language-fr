@@ -40,7 +40,7 @@ $lang = array_merge($lang, [
 	'EXTENSION'                => 'Extension',
 	'EXTENSIONS'               => 'Extensions',
 	'EXTENSIONS_ADMIN'         => 'Gestionnaire d’extensions',
-	'EXTENSIONS_EXPLAIN'       => 'Le gestionnaire d’extensions vous permet de gérer le statut de toutes vos extensions et de consulter les informations associées.',
+	'EXTENSIONS_EXPLAIN'       => 'Le gestionnaire d’extensions sert à gérer le statut de toutes vos extensions et à consulter les informations associées.',
 	'EXTENSION_INVALID_LIST'   => 'L’extension « %s » est invalide.<br>%s<br><br>',
 	'EXTENSION_NOT_AVAILABLE'  => 'Cette extension n’est pas disponible sur ce forum. Vérifiez la compatibilité de vos versions de phpBB et de PHP (consultez la page « Informations »).',
 	'EXTENSION_DIR_INVALID'    => 'Cette extension a une structure de répertoires invalide et ne peut pas être activée.',
@@ -131,6 +131,6 @@ $lang = array_merge($lang, [
 
 	'BROWSE_EXTENSIONS_DATABASE' => 'Parcourir la base de données des extensions',
 
-	'META_FIELD_NOT_SET' => 'Le méta-champ « %s » est requis et doit être configuré.',
-	'META_FIELD_INVALID' => 'Le méta-champ « %s » est invalide.',
+	'META_FIELD_NOT_SET' => 'Le métachamp « %s » est requis et doit être configuré.',
+	'META_FIELD_INVALID' => 'Le métachamp « %s » est invalide.',
 ]);

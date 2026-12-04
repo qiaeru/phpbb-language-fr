@@ -127,7 +127,7 @@ $lang = array_merge($lang, [
 	'NO_GROUPS_ADDED'   => 'Aucun groupe n’a été ajouté.',
 	'NO_GROUPS_CREATED' => 'Aucun groupe n’a été créé.',
 	'NO_PERMISSIONS'    => 'Ne pas copier les permissions',
-	'NO_USERS'          => 'Aucun utilisateur n’a été indiqué.',
+	'NO_USERS'          => 'Vous n’avez saisi aucun utilisateur.',
 	'NO_USERS_ADDED'    => 'Aucun utilisateur n’a été ajouté au groupe d’utilisateurs.',
 	'NO_VALID_USERS'    => 'Vous n’avez indiqué aucun utilisateur éligible à cette action.',
 

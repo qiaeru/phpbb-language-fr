@@ -258,7 +258,7 @@ $lang = array_merge($lang, [
 
 	'GENERAL_OPTIONS'  => 'Options générales',
 	'GENERAL_SETTINGS' => 'Paramètres généraux',
-	'GLOBAL_MASK'      => 'Masque de permission générale',
+	'GLOBAL_MASK'      => 'Masque des permissions générales',
 
 	'INSTALL'     => 'Installer',
 	'IP'          => 'Adresse IP de l’utilisateur',
@@ -376,7 +376,7 @@ $lang = array_merge($lang, [
 	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'           => 'La variable « mbstring.http_input » doit être laissée vide ou définie sur UTF-8. Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
 	'ERROR_MBSTRING_HTTP_OUTPUT'                  => 'La conversion des caractères de sortie HTTP n’est pas correctement configurée',
 	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'          => 'La variable « mbstring.http_output » doit être laissée vide ou définie sur UTF-8. Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
-	'ERROR_DEFAULT_CHARSET'                       => 'Le jeu de caractères par défaut est mal configuré',
+	'ERROR_DEFAULT_CHARSET'                       => 'Le jeu de caractères par défaut n’est pas correctement configuré',
 	'ERROR_DEFAULT_CHARSET_EXPLAIN'               => 'La variable « default_charset » doit être réglée sur « UTF-8 ». Vous pouvez consulter la valeur actuelle sur la page « Informations sur PHP ».',
 
 	'FILES_PER_DAY' => 'Moyenne de pièces jointes par jour',
@@ -730,7 +730,7 @@ $lang = array_merge($lang, [
 	'LOG_REASON_REMOVED' => '<strong>Suppression d’une raison de signalement ou de refus</strong><br>» %s',
 	'LOG_REASON_UPDATED' => '<strong>Mise à jour d’une raison de signalement ou de refus</strong><br>» %s',
 
-	'LOG_REFERER_INVALID'     => '<strong>Échec de la validation du référent</strong><br>»Le référent était « %1$s ». La requête a été rejetée et la session a été interrompue.',
+	'LOG_REFERER_INVALID'     => '<strong>Échec de la validation du référent</strong><br>» Le référent était « %1$s ». La requête a été rejetée et la session a été interrompue.',
 	'LOG_RESET_DATE'          => '<strong>Réinitialisation de la date d’ouverture du forum</strong>',
 	'LOG_RESET_ONLINE'        => '<strong>Réinitialisation du nombre maximal d’utilisateurs en ligne</strong>',
 	'LOG_RESYNC_FILES_STATS'  => '<strong>Resynchronisation des statistiques des fichiers</strong>',
@@ -740,7 +740,7 @@ $lang = array_merge($lang, [
 
 	'LOG_SEARCH_INDEX_CREATED' => '<strong>Création d’un index de recherche</strong><br>» %s',
 	'LOG_SEARCH_INDEX_REMOVED' => '<strong>Suppression d’un index de recherche</strong><br>» %s',
-	'LOG_SPHINX_ERROR'         => '<strong>Une erreur de Sphinx est survenue</strong><br>» %s',
+	'LOG_SPHINX_ERROR'         => '<strong>Erreur de Sphinx</strong><br>» %s',
 
 	'LOG_SPAMHAUS_OPEN_RESOLVER' => 'Spamhaus n’autorise pas les requêtes utilisant un résolveur ouvert. La vérification de la liste noire a été désactivée. Pour plus d’informations, consultez https://www.spamhaus.com/product/help-for-spamhaus-public-mirror-users/.',
 	'LOG_SPAMHAUS_VOLUME_LIMIT'  => 'La limite de volume des requêtes de Spamhaus a été dépassée. La vérification de la liste noire a été désactivée. Pour plus d’informations, consultez https://www.spamhaus.com/product/help-for-spamhaus-public-mirror-users/.',

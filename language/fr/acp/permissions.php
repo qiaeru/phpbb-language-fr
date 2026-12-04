@@ -137,7 +137,7 @@ $lang = array_merge($lang, [
 	'MANAGE_GROUPS' => 'Gérer les groupes d’utilisateurs',
 	'MANAGE_USERS'  => 'Gérer les utilisateurs',
 
-	'NO_AUTH_SETTING_FOUND'    => 'Paramètres de permissions non définis.',
+	'NO_AUTH_SETTING_FOUND'    => 'Les paramètres de permissions ne sont pas définis.',
 	'NO_ROLE_ASSIGNED'         => 'Aucun rôle n’est assigné…',
 	'NO_ROLE_ASSIGNED_EXPLAIN' => 'Sélectionner cette option ne modifie pas les permissions affichées à droite. Pour supprimer toutes les permissions, utilisez le lien « Tous sur NON ».',
 	'NO_ROLE_AVAILABLE'        => 'Aucun rôle n’est disponible',
