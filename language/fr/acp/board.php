@@ -179,7 +179,7 @@ $lang = array_merge($lang, [
 	'EDIT_TIME'                   => 'Limite de la durée de modification',
 	'EDIT_TIME_EXPLAIN'           => 'La limite de la durée de modification des messages publiés. Réglez cette valeur sur « 0 » pour ne pas limiter la durée de modification.',
 	'FLOOD_INTERVAL'              => 'Intervalle de publication',
-	'FLOOD_INTERVAL_EXPLAIN'      => 'Le nombre de secondes qui s’écouleront avant qu’un utilisateur puisse de nouveau avoir la possibilité de publier de nouveaux messages. Pour autoriser les utilisateurs à ignorer cet intervalle, vous devrez modifier leurs permissions.',
+	'FLOOD_INTERVAL_EXPLAIN'      => 'Le nombre de secondes qu’un utilisateur doit attendre entre deux publications. Pour autoriser les utilisateurs à ignorer cet intervalle, vous devrez modifier leurs permissions.',
 	'HOT_THRESHOLD'               => 'Seuil de popularité des sujets',
 	'HOT_THRESHOLD_EXPLAIN'       => 'Le nombre de messages par sujet à atteindre pour qu’un sujet soit considéré comme populaire. Réglez cette valeur sur « 0 » pour désactiver ce comportement.',
 	'MAX_POLL_OPTIONS'            => 'Nombre maximal d’options par sondage',
@@ -230,7 +230,7 @@ $lang = array_merge($lang, [
 	'ACC_ACTIVATION_WARNING'           => 'La méthode d’activation actuelle nécessite que l’envoi d’e-mails soit activé, sinon les inscriptions seront désactivées. Activez l’envoi d’e-mails ou choisissez une autre méthode d’activation.',
 	'NEW_MEMBER_POST_LIMIT'            => 'Limite de messages des nouveaux membres',
 	'NEW_MEMBER_POST_LIMIT_EXPLAIN'    => 'Les nouveaux membres seront ajoutés au groupe des utilisateurs nouvellement inscrits jusqu’à ce qu’ils atteignent ce nombre de messages. Vous pouvez utiliser ce groupe pour empêcher ces membres d’utiliser la messagerie privée ou pour vérifier leurs messages. Réglez cette valeur sur « 0 » pour désactiver ce comportement.',
-	'NEW_MEMBER_GROUP_DEFAULT'         => 'Instaurer le groupe des utilisateurs nouvellement inscrits en tant que groupe par défaut',
+	'NEW_MEMBER_GROUP_DEFAULT'         => 'Définir le groupe des utilisateurs nouvellement inscrits comme groupe par défaut',
 	'NEW_MEMBER_GROUP_DEFAULT_EXPLAIN' => 'Si cette option est activée et qu’une nouvelle limite de messages des nouveaux membres est indiquée, les utilisateurs nouvellement inscrits ne seront pas uniquement membres du groupe des utilisateurs nouvellement inscrits, mais ce groupe sera également leur groupe par défaut. Cela peut être utile pour attribuer au groupe un rang ou un avatar par défaut, dont ces utilisateurs hériteront.',
 
 	'ACC_ADMIN'   => 'Par un administrateur',
@@ -389,7 +389,7 @@ $lang = array_merge($lang, [
 
 // Load Settings
 $lang = array_merge($lang, [
-	'ACP_LOAD_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez activer et désactiver certaines fonctionnalités du forum pour réduire la charge de traitement. Sur la plupart des serveurs, il n’est pas nécessaire de désactiver ces fonctionnalités. Cependant, sur certains systèmes d’exploitation ou offres d’hébergements mutualisés, il est préférable de désactiver certaines fonctionnalités dont vous n’avez pas réellement besoin. Vous pouvez également limiter certaines options relatives à la charge du système et aux sessions actives qui désactiveront automatiquement votre forum si les valeurs sont dépassées.',
+	'ACP_LOAD_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez activer et désactiver certaines fonctionnalités du forum pour réduire la charge de traitement. Sur la plupart des serveurs, il n’est pas nécessaire de désactiver ces fonctionnalités. Cependant, sur certains systèmes d’exploitation ou offres d’hébergement mutualisé, il est préférable de désactiver certaines fonctionnalités dont vous n’avez pas réellement besoin. Vous pouvez également limiter certaines options relatives à la charge du système et aux sessions actives qui désactiveront automatiquement votre forum si les valeurs sont dépassées.',
 
 	'ALLOW_CDN'                             => 'Autoriser l’utilisation de contenu hébergé sur des serveurs externes',
 	'ALLOW_CDN_EXPLAIN'                     => 'Si cette option est activée, certains fichiers seront servis à partir de serveurs tiers externes au lieu de votre serveur. Cela permet de réduire la bande passante du réseau utilisée par votre serveur mais peut présenter un problème de confidentialité dans certains pays. Dans une installation de phpBB par défaut, cela implique le chargement de « jQuery » et de la police « Open Sans » depuis le réseau de diffusion de contenu de Google. Cela s’applique également à la police « Font Awesome » que phpBB et certaines extensions utilisent pour le rendu des icônes.',
@@ -429,7 +429,7 @@ $lang = array_merge($lang, [
 	'YES_POST_MARKING'                      => 'Activer les sujets pointés',
 	'YES_POST_MARKING_EXPLAIN'              => 'Les sujets pointés indiquent aux utilisateurs s’ils ont publié un message dans un sujet.',
 	'YES_READ_MARKING'                      => 'Activer l’indicateur de lecture par le serveur',
-	'YES_READ_MARKING_EXPLAIN'              => 'Les sujets seront marqués comme lus ou non lus dans la base de données de votre serveur au lieu de stocker cette information dans un cookie.',
+	'YES_READ_MARKING_EXPLAIN'              => 'L’état lu ou non lu des sujets sera enregistré dans la base de données de votre serveur plutôt que dans un cookie.',
 	'YES_UNREAD_SEARCH'                     => 'Activer la recherche des messages non lus',
 ]);
 
@@ -471,7 +471,7 @@ $lang = array_merge($lang, [
 
 // Server Settings
 $lang = array_merge($lang, [
-	'ACP_SERVER_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez configurer les paramètres relatifs au serveur et au domaine. Assurez-vous de la validité des données présentes ci-dessous car vos e-mails pourraient contenir des informations erronées si des données invalides étaient présentes. Lorsque vous saisissez le nom de domaine, n’oubliez pas d’inclure le protocole, tel que « http:// » ou « https:// ». Ne modifiez le port que si votre serveur fonctionne sous un port différent dont vous avez connaissance, mais sachez néanmoins que le port 80 convient dans la plupart des cas.',
+	'ACP_SERVER_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez configurer les paramètres relatifs au serveur et au domaine. Assurez-vous de la validité des données présentes ci-dessous car vos e-mails pourraient contenir des informations erronées si des données invalides étaient présentes. Lorsque vous saisissez le nom de domaine, n’oubliez pas d’inclure le protocole, tel que « http:// » ou « https:// ». Ne modifiez le port que si vous savez que votre serveur en utilise un autre. Le port 80 convient dans la plupart des cas.',
 
 	'ENABLE_GZIP'                         => 'Activer la compression GZip',
 	'ENABLE_GZIP_EXPLAIN'                 => 'Le contenu généré sera compressé avant d’être envoyé aux utilisateurs. Cela peut réduire le trafic du réseau mais augmentera en contrepartie l’utilisation du processeur de votre serveur et de vos utilisateurs. L’extension PHP « zlib » doit être chargée pour que la compression fonctionne.',
@@ -493,7 +493,7 @@ $lang = array_merge($lang, [
 	'SERVER_PORT'                         => 'Port du serveur',
 	'SERVER_PORT_EXPLAIN'                 => 'Le port utilisé par votre serveur (par exemple « 443 » en <em>https</em> ou « 80 » en <em>http</em>). Ne modifiez cette valeur que si votre serveur utilise un autre port.',
 	'SERVER_PROTOCOL'                     => 'Protocole du serveur',
-	'SERVER_PROTOCOL_EXPLAIN'             => 'Le protocole du serveur qui sera utilisé si les paramètres de la redirection du serveur sont forcés. Si ces derniers ne sont pas forcés ou que ce champ est vide, le protocole sera alors déterminé selon le paramètre du cookie sécurisé, qui choisira entre utiliser « http:// » ou « https:// ».',
+	'SERVER_PROTOCOL_EXPLAIN'             => 'Le protocole du serveur qui sera utilisé si les paramètres de la redirection du serveur sont forcés. Si ces derniers ne sont pas forcés ou que ce champ est vide, le protocole sera alors déterminé selon le paramètre du cookie sécurisé (« http:// » ou « https:// »).',
 	'SERVER_URL_SETTINGS'                 => 'Paramètres de la redirection du serveur',
 	'SMILIES_PATH'                        => 'Chemin vers le répertoire de stockage des émoticônes',
 	'SMILIES_PATH_EXPLAIN'                => 'Le chemin relatif à la racine du répertoire de votre forum, tel que « images/smilies ».',
@@ -555,7 +555,7 @@ $lang = array_merge($lang, [
 	'TPL_ALLOW_PHP'                        => 'Autoriser le code PHP dans les modèles',
 	'TPL_ALLOW_PHP_EXPLAIN'                => 'Si cette option est activée, les instructions « PHP » et « INCLUDEPHP » seront reconnues et analysées dans les modèles.',
 	'UPLOAD_CERT_VALID'                    => 'Valider les certificats des imports distants',
-	'UPLOAD_CERT_VALID_EXPLAIN'            => 'Si cette option est activée, les certificats des imports distants seront validés. Le paquet de l’autorité de certification devra être défini en configurant « openssl.cafile » ou « curl.cainfo » dans le fichier « php.ini ».',
+	'UPLOAD_CERT_VALID_EXPLAIN'            => 'Si cette option est activée, les certificats des imports distants seront validés. Les certificats des autorités de certification devront être définis en configurant « openssl.cafile » ou « curl.cainfo » dans le fichier « php.ini ».',
 ]);
 
 // Email Settings
@@ -565,7 +565,7 @@ $lang = array_merge($lang, [
 	'ADMIN_EMAIL'                    => 'Adresse e-mail d’expédition',
 	'ADMIN_EMAIL_EXPLAIN'            => 'Cette adresse sera utilisée comme l’adresse d’expédition de tous les e-mails. Cela correspond à l’adresse e-mail du contact technique. Elle sera toujours utilisée comme l’adresse e-mail de l’expéditeur dans tous les messages.',
 	'BOARD_EMAIL_FORM'               => 'Permettre aux utilisateurs d’envoyer des e-mails via le forum',
-	'BOARD_EMAIL_FORM_EXPLAIN'       => 'Si cette option est activée, les utilisateurs pourront, au lieu d’afficher les adresses e-mail, envoyer des e-mails depuis le forum.',
+	'BOARD_EMAIL_FORM_EXPLAIN'       => 'Si cette option est activée, les utilisateurs pourront s’envoyer des e-mails depuis le forum sans que leur adresse e-mail soit affichée.',
 	'BOARD_HIDE_EMAILS'              => 'Masquer les adresses e-mail',
 	'BOARD_HIDE_EMAILS_EXPLAIN'      => 'Les adresses e-mail peuvent être masquées pour qu’elles demeurent confidentielles.',
 	'CONTACT_EMAIL'                  => 'Adresse e-mail de contact',

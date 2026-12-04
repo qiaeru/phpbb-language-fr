@@ -58,7 +58,7 @@ $lang = array_merge($lang, [
 	'ATTACH_EXT_GROUPS_URL'           => 'Groupes d’extensions',
 	'ATTACH_ID'                       => 'Identifiant',
 	'ATTACH_MAX_FILESIZE'             => 'Taille maximale des pièces jointes',
-	'ATTACH_MAX_FILESIZE_EXPLAIN'     => 'La taille maximale des pièces jointes. Si cette valeur est sur « 0 », la taille ne sera limitée que par votre configuration de PHP.',
+	'ATTACH_MAX_FILESIZE_EXPLAIN'     => 'La taille maximale des pièces jointes. Si cette valeur est réglée sur « 0 », la taille ne sera limitée que par votre configuration de PHP.',
 	'ATTACH_MAX_PM_FILESIZE'          => 'Taille maximale des pièces jointes dans les messages privés',
 	'ATTACH_MAX_PM_FILESIZE_EXPLAIN'  => 'La taille maximale des pièces jointes insérées dans les messages privés. Réglez cette valeur sur « 0 » si vous ne souhaitez pas limiter cette taille.',
 	'ATTACH_ORPHAN_URL'               => 'Pièces jointes orphelines',
@@ -101,7 +101,7 @@ $lang = array_merge($lang, [
 	'EXT_GROUP_IMAGES'             => 'Images',
 	'EXT_GROUP_PLAIN_TEXT'         => 'Texte brut',
 
-	'FILES_GONE'        => 'Certaines pièces jointes à supprimer sont introuvables (peut-être déjà supprimées). Les pièces jointes détectées ont bien été supprimées.',
+	'FILES_GONE'        => 'Certaines pièces jointes à supprimer sont introuvables (peut-être déjà supprimées). Celles qui existaient ont bien été supprimées.',
 	'FILES_STATS_WRONG' => 'Les fichiers statistiques semblent contenir des informations erronées et doivent être resynchronisés. Valeurs actuelles : %1$d pièces jointes, taille totale %2$s.<br>Cliquez %3$sici%4$s pour resynchroniser les fichiers statistiques.',
 
 	'GO_TO_EXTENSIONS' => 'Aller sur la page de gestion des extensions',
@@ -138,7 +138,7 @@ $lang = array_merge($lang, [
 	'NO_FILE_CAT'               => 'Aucune',
 	'NO_IMAGE'                  => 'Aucune image',
 	'NO_UPLOAD_DIR'             => 'Le répertoire d’import est introuvable.',
-	'NO_WRITE_UPLOAD'           => 'Le répertoire d’import est en lecture seule. Modifiez ses droits pour autoriser l’écriture par votre serveur.',
+	'NO_WRITE_UPLOAD'           => 'Le répertoire d’import est en lecture seule. Modifiez ses droits pour autoriser votre serveur web à y écrire.',
 
 	'ONLY_ALLOWED_IN_PM' => 'Autorisé uniquement dans les messages privés',
 	'ORDER_ALLOW_DENY'   => 'Autoriser',
