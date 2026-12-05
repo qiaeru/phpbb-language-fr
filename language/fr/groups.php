@@ -62,6 +62,7 @@ $lang = array_merge($lang, [
 	'GROUP_JOIN_PENDING_CONFIRM'      => 'Voulez-vous vraiment demander à rejoindre ce groupe ?',
 	'GROUP_JOINED'                    => 'Vous avez rejoint ce groupe.',
 	'GROUP_JOINED_PENDING'            => 'Votre demande d’adhésion a été prise en compte. Le responsable du groupe l’examinera prochainement.',
+	'GROUP_LEADER_RESTRICTED'         => 'Certains groupes dont vous êtes responsable ne figurent pas ici. Seuls les administrateurs peuvent gérer les groupes spéciaux et les groupes disposant de permissions d’administration, depuis le panneau de contrôle d’administration.',
 	'GROUP_LIST'                      => 'Gérer les utilisateurs',
 	'GROUP_MEMBERS'                   => 'Membres du groupe',
 	'GROUP_NAME'                      => 'Nom du groupe',
@@ -80,6 +81,7 @@ $lang = array_merge($lang, [
 	'LOGIN_EXPLAIN_GROUP' => 'Connectez-vous à votre compte pour consulter les informations de ce groupe.',
 
 	'NO_LEADERS'                    => 'Vous n’êtes responsable d’aucun groupe.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'  => 'Seuls les administrateurs peuvent gérer les groupes spéciaux et les groupes disposant de permissions d’administration, depuis le panneau de contrôle d’administration.',
 	'NOT_LEADER_OF_GROUP'           => 'Opération impossible : vous n’êtes pas responsable de ce groupe.',
 	'NOT_MEMBER_OF_GROUP'           => 'Opération impossible : vous n’êtes pas membre de ce groupe, ou votre demande d’adhésion n’a pas encore été approuvée.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP' => 'Vous ne pouvez pas vous retirer de votre groupe par défaut.',

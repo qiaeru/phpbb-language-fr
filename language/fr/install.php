@@ -208,6 +208,7 @@ $lang = array_merge($lang, [
 	'SERVER_CONFIG'        => 'Configuration du serveur',
 	'SCRIPT_PATH'          => 'Chemin du forum',
 	'SCRIPT_PATH_EXPLAIN'  => 'Le chemin menant à votre forum par rapport au nom de domaine, par exemple « /phpBB3 ».',
+	'INST_ERR_MISSING_SERVER_NAME' => 'Vous devez saisir un nom de domaine.',
 ]);
 
 // Default database schema entries...

@@ -661,6 +661,7 @@ $lang = array_merge($lang, [
 	],
 
 	'GROUPS_EXPLAIN'  => 'Les groupes d’utilisateurs aident les administrateurs à mieux gérer les utilisateurs. Dès votre inscription, votre compte rejoint automatiquement un groupe par défaut. Ce groupe définit votre apparence auprès des autres utilisateurs, par exemple la couleur de votre nom d’utilisateur, votre avatar ou votre rang. Selon la politique des administrateurs du forum, ils peuvent vous permettre de changer de groupe par défaut, d’appartenir à plusieurs groupes et d’en rejoindre de nouveaux. Certains groupes accordent des permissions supplémentaires qui donnent accès à du contenu exclusif ou à de nouvelles fonctionnalités dans d’autres domaines.',
+	'GROUPS_MANAGE_EXPLAIN' => 'Les responsables de groupe peuvent modifier les informations de leurs groupes d’utilisateurs (nom, description, couleur, rang ou avatar) et ajouter, retirer ou approuver des membres. Selon vos permissions, certaines de ces options peuvent ne pas être disponibles.',
 	'GROUP_LEADER'    => 'Responsable',
 	'GROUP_MEMBER'    => 'Membre',
 	'GROUP_PENDING'   => 'Membre en attente',
