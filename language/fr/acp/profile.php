@@ -80,7 +80,7 @@ $lang = array_merge($lang, [
 	'DISPLAY_PROFILE_FIELD_EXPLAIN' => 'Le champ de profil est affiché à tous les emplacements autorisés par les paramètres de la charge. Désactivez cette option pour masquer le champ sur les pages des sujets, les profils et la liste des membres.',
 	'DROPDOWN_ENTRIES_EXPLAIN'      => 'Saisissez vos options. Chaque option doit être sur une nouvelle ligne.',
 
-	'EDIT_DROPDOWN_LANG_EXPLAIN' => 'Vous pourrez modifier les libellés et ajouter de nouvelles options à la fin plus tard. Évitez d’insérer de nouvelles options entre des options existantes ou d’en supprimer au milieu de la liste : cela pourrait attribuer une mauvaise option à vos utilisateurs. Si vous supprimez les dernières options, les utilisateurs qui les avaient choisies retrouveront l’option par défaut.',
+	'EDIT_DROPDOWN_LANG_EXPLAIN' => 'Vous pourrez modifier les libellés et ajouter de nouvelles options à la fin de la liste. Évitez d’insérer de nouvelles options entre des options existantes ou d’en supprimer au milieu de la liste : cela pourrait attribuer une mauvaise option à vos utilisateurs. Si vous supprimez les dernières options, les utilisateurs qui les avaient choisies retrouveront l’option par défaut.',
 	'EMPTY_FIELD_IDENT'          => 'L’identifiant du champ est vide.',
 	'EMPTY_USER_FIELD_NAME'      => 'Saisissez le nom ou le titre du champ.',
 	'ENTRIES'                    => 'Éléments',

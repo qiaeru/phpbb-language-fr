@@ -84,7 +84,7 @@ $lang = array_merge($lang, [
 	'NOT_ALLOWED_MANAGE_GROUP_ACP'  => 'Seuls les administrateurs peuvent gérer les groupes spéciaux et les groupes disposant de permissions d’administration, depuis le panneau de contrôle d’administration.',
 	'NOT_LEADER_OF_GROUP'           => 'Opération impossible : vous n’êtes pas responsable de ce groupe.',
 	'NOT_MEMBER_OF_GROUP'           => 'Opération impossible : vous n’êtes pas membre de ce groupe, ou votre demande d’adhésion n’a pas encore été approuvée.',
-	'NOT_RESIGN_FROM_DEFAULT_GROUP' => 'Vous ne pouvez pas vous retirer de votre groupe par défaut.',
+	'NOT_RESIGN_FROM_DEFAULT_GROUP' => 'Vous ne pouvez pas quitter votre groupe par défaut.',
 
 	'PRIMARY_GROUP' => 'Groupe principal',
 

@@ -48,7 +48,7 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_NOSCRIPT'                => 'Activez JavaScript dans votre navigateur pour charger le formulaire.',
 	'RECAPTCHA_NOT_AVAILABLE'           => 'Vous devez créer un compte sur <a href="https://www.google.com/recaptcha">le site web de reCAPTCHA</a> (en anglais) pour utiliser reCAPTCHA.',
 	'RECAPTCHA_INVISIBLE'               => 'Ce CAPTCHA est invisible. Pour vérifier qu’il fonctionne, une petite icône devrait apparaître dans le coin inférieur droit de la page.',
-	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS' => 'Vous avez dépassé le nombre maximum de tentatives de connexion.<br>En plus du nom d’utilisateur et du mot de passe, reCAPTCHA v3 invisible sera utilisé pour authentifier votre session.',
+	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS' => 'Vous avez dépassé le nombre maximum de tentatives de connexion.<br>En plus du nom d’utilisateur et du mot de passe, le reCAPTCHA v3 invisible sera utilisé pour authentifier votre session.',
 
 	'RECAPTCHA_PUBLIC'             => 'Clé du site',
 	'RECAPTCHA_PUBLIC_EXPLAIN'     => 'Votre clé de site sur reCAPTCHA. Les clés peuvent être récupérées sur <a href="https://www.google.com/recaptcha">le site web de reCAPTCHA</a> (en anglais). Utilisez le type de badge « Invisible reCAPTCHA » de reCAPTCHA v2.',

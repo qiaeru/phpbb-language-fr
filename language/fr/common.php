@@ -272,7 +272,7 @@ $lang = array_merge($lang, [
 	'FORUM_RULES_LINK'      => 'Consulter les règles du forum',
 	'FROM'                  => 'de',
 	'FSOCK_DISABLED'        => 'L’opération a échoué : la fonction « fsockopen » est désactivée ou le serveur est introuvable.',
-	'FSOCK_TIMEOUT'         => 'Délai de réponse expiré lors de la lecture du flux réseau.',
+	'FSOCK_TIMEOUT'         => 'Le délai de lecture du flux réseau a expiré.',
 
 	'FILESYSTEM_CANNOT_CHANGE_FILE_GROUP'       => 'Impossible de modifier le groupe du fichier',
 	'FILESYSTEM_CANNOT_CHANGE_FILE_PERMISSIONS' => 'Impossible de modifier les permissions du fichier',
@@ -445,14 +445,14 @@ $lang = array_merge($lang, [
 	'MODERATE'                    => 'Modérer',
 	'MODERATOR'                   => 'Modérateur',
 	'MODERATORS'                  => 'Modérateurs',
-	'MODULE_NOT_ACCESS'           => 'Le module est inaccessible',
-	'MODULE_NOT_FIND'             => 'Le module « %s » est introuvable',
-	'MODULE_FILE_INCORRECT_CLASS' => 'Le fichier du module « %s » ne contient pas la classe « %s »',
+	'MODULE_NOT_ACCESS'           => 'Le module est inaccessible.',
+	'MODULE_NOT_FIND'             => 'Le module « %s » est introuvable.',
+	'MODULE_FILE_INCORRECT_CLASS' => 'Le fichier du module « %s » ne contient pas la classe « %s ».',
 	'MONTH'                       => 'Mois',
 	'MOVE'                        => 'Déplacer',
 
 	'NA'                       => 'ND',
-	'NEWEST_USER'              => 'Notre membre le plus récent est <strong>%s</strong>',
+	'NEWEST_USER'              => 'Notre dernier membre inscrit est <strong>%s</strong>',
 	'NEW_MESSAGE'              => 'Nouveau message',
 	'NEW_MESSAGES'             => 'Nouveaux messages',
 	'NEW_POST'                 => 'Nouveau message', // Not used anymore
@@ -691,7 +691,7 @@ $lang = array_merge($lang, [
 	'RETURN_TO_INDEX'          => 'Revenir à l’accueil du forum',
 
 	'ROUTE_NOT_FOUND'              => 'La route « %s » est introuvable.',
-	'ROUTE_INVALID_MISSING_PARAMS' => 'Paramètres invalides ou manquants pour la route « %s ».',
+	'ROUTE_INVALID_MISSING_PARAMS' => 'Les paramètres transmis à la route « %s » sont invalides ou manquants.',
 
 	'FEED'                     => 'Flux',
 	'FEED_NEWS'                => 'Nouveautés',

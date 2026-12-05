@@ -296,17 +296,17 @@ $lang = array_merge($lang, [
 
 // Installer's general messages
 $lang = array_merge($lang, [
-	'MODULE_NOT_FOUND'             => 'Module introuvable',
+	'MODULE_NOT_FOUND'             => 'Le module est introuvable.',
 	'MODULE_NOT_FOUND_DESCRIPTION' => 'Impossible de trouver le module : le service « %s » n’est pas défini.',
 
-	'TASK_NOT_FOUND'             => 'Tâche introuvable',
+	'TASK_NOT_FOUND'             => 'La tâche est introuvable.',
 	'TASK_NOT_FOUND_DESCRIPTION' => 'Impossible de trouver la tâche : le service « %s » n’est pas défini.',
 
 	'SKIP_MODULE' => 'Le module « %s » a été ignoré.',
 	'SKIP_TASK'   => 'La tâche « %s » a été ignorée.',
 
-	'TASK_SERVICE_INSTALLER_MISSING' => 'Tous les services de tâches du programme d’installation doivent commencer par « installer ».',
-	'TASK_CLASS_NOT_FOUND'           => 'La définition du service de tâches du programme d’installation est invalide. Le nom de service « %1$s » a été indiqué alors que l’espace de noms de classe attendu est « %2$s ». Pour plus d’informations, consultez la documentation sur « task_interface ».',
+	'TASK_SERVICE_INSTALLER_MISSING' => 'Tous les services de tâches de l’assistant d’installation doivent commencer par « installer ».',
+	'TASK_CLASS_NOT_FOUND'           => 'La définition du service de tâches de l’assistant d’installation est invalide. Le nom de service « %1$s » a été indiqué alors que l’espace de noms de classe attendu est « %2$s ». Pour plus d’informations, consultez la documentation sur « task_interface ».',
 
 	'INSTALLER_CONFIG_NOT_WRITABLE' => 'Le fichier de configuration de l’assistant d’installation est en lecture seule.',
 ]);
@@ -384,9 +384,9 @@ $lang = array_merge($lang, [
 	'UPDATE_TYPE_DB_ONLY' => 'Mettre à jour uniquement la base de données',
 
 	// File updater methods
-	'UPDATE_FILE_METHOD_TITLE' => 'Méthodes de l’outil de mise à jour des fichiers',
+	'UPDATE_FILE_METHOD_TITLE' => 'Méthodes de l’assistant de mise à jour des fichiers',
 
-	'UPDATE_FILE_METHOD'            => 'Méthode de l’outil de mise à jour des fichiers',
+	'UPDATE_FILE_METHOD'            => 'Méthode de l’assistant de mise à jour des fichiers',
 	'UPDATE_FILE_METHOD_DOWNLOAD'   => 'Télécharger les fichiers modifiés dans une archive',
 	'UPDATE_FILE_METHOD_FTP'        => 'Mettre à jour les fichiers par FTP (automatique)',
 	'UPDATE_FILE_METHOD_FILESYSTEM' => 'Mettre à jour les fichiers par accès direct aux fichiers (automatique)',
@@ -521,10 +521,10 @@ $lang = array_merge($lang, [
 	'AUTHOR_NOTES'             => 'Notes de l’auteur<br>» %s',
 	'STARTING_CONVERT'         => 'Démarrage du processus de conversion',
 	'CONFIG_CONVERT'           => 'Conversion de la configuration',
-	'DONE'                     => 'Effectué',
+	'DONE'                     => 'Terminé',
 	'PREPROCESS_STEP'          => 'Exécution des fonctions et des requêtes de prétraitement',
-	'FILLING_TABLE'            => 'Alimentation de la table « %s »',
-	'FILLING_TABLES'           => 'Alimentation des tables',
+	'FILLING_TABLE'            => 'Remplissage de la table « %s »',
+	'FILLING_TABLES'           => 'Remplissage des tables',
 	'DB_ERR_INSERT'            => 'Le traitement de la requête « INSERT » a échoué.',
 	'DB_ERR_LAST'              => 'Le traitement de « query_last » a échoué.',
 	'DB_ERR_QUERY_FIRST'       => 'L’exécution de « query_first » a échoué.',
@@ -577,7 +577,7 @@ $lang = array_merge($lang, [
 	'CONV_ERROR_REPLACE_CATEGORY'    => 'Impossible d’insérer le nouveau forum en remplacement de l’ancienne catégorie.',
 	'CONV_ERROR_REPLACE_FORUM'       => 'Impossible d’insérer le nouveau forum en remplacement de l’ancien forum.',
 	'CONV_ERROR_USER_ACCESS'         => 'Impossible d’obtenir les informations d’authentification de l’utilisateur.',
-	'CONV_ERROR_WRONG_GROUP'         => 'Définition de groupe incorrecte : « %1$s » dans « %2$s ».',
+	'CONV_ERROR_WRONG_GROUP'         => 'Le groupe « %1$s » défini dans « %2$s » est incorrect.',
 	'CONV_OPTIONS_BODY'              => 'Cette page collecte les informations nécessaires à l’accès au forum source. Saisissez les informations de connexion à la base de données de votre ancien forum. Le convertisseur ne modifie rien dans cette base de données. Le forum source doit être désactivé pour permettre une conversion cohérente.',
 	'CONV_SAVED_MESSAGES'            => 'Messages enregistrés',
 

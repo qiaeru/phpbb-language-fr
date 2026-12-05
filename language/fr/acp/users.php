@@ -73,13 +73,13 @@ $lang = array_merge($lang, [
 	'GROUP_DEMOTE'  => 'Rétrograder le responsable du groupe',
 	'GROUP_PROMOTE' => 'Promouvoir en responsable du groupe',
 
-	'IP_WHOIS_FOR' => 'À qui appartient l’IP « %s »',
+	'IP_WHOIS_FOR' => 'À qui appartient l’adresse IP « %s »',
 
 	'LAST_ACTIVE' => 'Dernière activité',
 
 	'MOVE_POSTS_EXPLAIN' => 'Sélectionnez le forum vers lequel déplacer tous les messages de cet utilisateur.',
 
-	'NO_SPECIAL_RANK'    => 'Aucun rang spécial n’a été indiqué',
+	'NO_SPECIAL_RANK'    => 'Aucun rang spécial n’est attribué',
 	'NO_WARNINGS'        => 'Cet utilisateur n’a reçu aucun avertissement.',
 	'NOT_MANAGE_FOUNDER' => 'Vous tentez de gérer un utilisateur ayant le statut de fondateur. Seuls les fondateurs peuvent gérer d’autres fondateurs.',
 
@@ -109,7 +109,7 @@ $lang = array_merge($lang, [
 	'USER_ADMIN_DEL_OUTBOX'        => 'Vider la boîte d’envoi des messages privés',
 	'USER_ADMIN_DEL_POSTS'         => 'Supprimer tous les messages',
 	'USER_ADMIN_DEL_SIG'           => 'Supprimer la signature',
-	'USER_ADMIN_EXPLAIN'           => 'Depuis cette page, vous pouvez modifier les informations et données de vos utilisateurs et gérer certaines de leurs fonctionnalités.',
+	'USER_ADMIN_EXPLAIN'           => 'Depuis cette page, vous pouvez modifier les informations de vos utilisateurs et gérer certaines de leurs fonctionnalités.',
 	'USER_ADMIN_FORCE'             => 'Forcer la réactivation',
 	'USER_ADMIN_LEAVE_NR'          => 'Retirer du groupe des utilisateurs nouvellement inscrits',
 	'USER_ADMIN_MOVE_POSTS'        => 'Déplacer tous les messages',

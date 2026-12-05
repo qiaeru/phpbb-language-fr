@@ -100,7 +100,7 @@ $lang = array_merge($lang, [
 
 	'MAX_SEARCH_CHARS'                => 'Nombre maximal de caractères indexés dans la recherche',
 	'MAX_SEARCH_CHARS_EXPLAIN'        => 'Les mots ne dépassant pas ce nombre de caractères seront indexés.',
-	'MAX_NUM_SEARCH_KEYWORDS'         => 'Nombre maximal de mots clés',
+	'MAX_NUM_SEARCH_KEYWORDS'         => 'Nombre maximal de mots-clés',
 	'MAX_NUM_SEARCH_KEYWORDS_EXPLAIN' => 'Le nombre maximal de mots-clés que les utilisateurs pourront rechercher. Réglez cette valeur sur « 0 » si vous ne souhaitez pas limiter le nombre de mots-clés.',
 	'MIN_SEARCH_CHARS'                => 'Nombre minimal de caractères indexés dans la recherche',
 	'MIN_SEARCH_CHARS_EXPLAIN'        => 'Les mots contenant au moins ce nombre de caractères seront indexés.',
