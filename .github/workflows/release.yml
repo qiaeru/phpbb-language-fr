@@ -21,7 +21,7 @@ jobs:
           git archive --format=zip --prefix="french_${VERSION_UNDERSCORE}/" -o "$ARCHIVE" HEAD
           echo "ARCHIVE=$ARCHIVE" >> "$GITHUB_ENV"
       - name: Publish release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: ${{ env.ARCHIVE }}
           prerelease: ${{ contains(github.ref_name, '-') }}
