@@ -2,7 +2,7 @@ Subject: Mise à jour critique requise : phpBB {NEW_VERSION} est disponible pou
 
 Bonjour {USERNAME},
 
-Une mise à jour de sécurité critique a été publiée pour votre installation de phpBB et doit être installée immédiatement.
+Une mise à jour de sécurité critique a été publiée pour votre installation de phpBB et devrait être installée immédiatement.
 
 Votre forum utilise la version {CURRENT_VERSION}, et une nouvelle version qui corrige des failles de sécurité critiques est disponible. Nous vous recommandons de mettre à jour immédiatement votre forum vers la dernière version disponible, {NEW_VERSION}, pour qu’il reste sécurisé et protégé.
 

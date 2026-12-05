@@ -1,4 +1,4 @@
-Subject: Demande à rejoindre votre groupe
+Subject: Demande d’adhésion à votre groupe
 
 Bonjour {USERNAME},
 

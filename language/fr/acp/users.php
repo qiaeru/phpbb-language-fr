@@ -81,7 +81,7 @@ $lang = array_merge($lang, [
 
 	'NO_SPECIAL_RANK'    => 'Aucun rang spécial n’a été indiqué',
 	'NO_WARNINGS'        => 'Cet utilisateur n’a reçu aucun avertissement.',
-	'NOT_MANAGE_FOUNDER' => 'Vous tentez de modifier un utilisateur ayant le statut de fondateur. Seuls les fondateurs peuvent gérer d’autres fondateurs.',
+	'NOT_MANAGE_FOUNDER' => 'Vous tentez de gérer un utilisateur ayant le statut de fondateur. Seuls les fondateurs peuvent gérer d’autres fondateurs.',
 
 	'QUICK_TOOLS' => 'Actions rapides',
 
@@ -111,7 +111,7 @@ $lang = array_merge($lang, [
 	'USER_ADMIN_DEL_SIG'           => 'Supprimer la signature',
 	'USER_ADMIN_EXPLAIN'           => 'Depuis cette page, vous pouvez modifier les informations et données de vos utilisateurs et gérer certaines de leurs fonctionnalités.',
 	'USER_ADMIN_FORCE'             => 'Forcer la réactivation',
-	'USER_ADMIN_LEAVE_NR'          => 'Retirer des nouvellement inscrits',
+	'USER_ADMIN_LEAVE_NR'          => 'Retirer du groupe des utilisateurs nouvellement inscrits',
 	'USER_ADMIN_MOVE_POSTS'        => 'Déplacer tous les messages',
 	'USER_ADMIN_SIG_REMOVED'       => 'La signature associée au compte de l’utilisateur a été supprimée.',
 	'USER_ATTACHMENTS_REMOVED'     => 'Toutes les pièces jointes importées par cet utilisateur ont été supprimées.',
@@ -121,7 +121,7 @@ $lang = array_merge($lang, [
 	'USER_CUSTOM_PROFILE_FIELDS'   => 'Champs de profil personnalisés',
 	'USER_DELETED'                 => 'L’utilisateur a été supprimé.',
 	'USER_GROUP_ADD'               => 'Ajouter l’utilisateur au groupe',
-	'USER_GROUP_NORMAL'            => 'L’utilisateur est membre des groupes normaux',
+	'USER_GROUP_NORMAL'            => 'L’utilisateur est membre des groupes définis par un administrateur',
 	'USER_GROUP_PENDING'           => 'L’utilisateur est en attente d’adhésion aux groupes',
 	'USER_GROUP_SPECIAL'           => 'L’utilisateur est membre des groupes prédéfinis',
 	'USER_LIFTED_NR'               => 'Le statut d’utilisateur nouvellement inscrit a été supprimé.',

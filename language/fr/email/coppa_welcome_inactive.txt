@@ -2,7 +2,7 @@ Subject: Bienvenue sur « {SITENAME} »
 
 {WELCOME_MSG}
 
-En accord avec la COPPA, votre compte est actuellement inactif.
+Conformément à la COPPA, votre compte est actuellement inactif.
 
 Imprimez ce message, faites-le signer et dater par vos parents ou tuteurs, puis faxez-le à :
 

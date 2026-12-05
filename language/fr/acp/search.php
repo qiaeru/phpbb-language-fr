@@ -37,7 +37,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
-	'ACP_SEARCH_INDEX_EXPLAIN'    => 'Depuis cette page, vous pouvez gérer les index des méthodes d’indexation de la recherche. Le moteur de recherche n’utilise qu’une seule méthode à la fois ; supprimez les index inutilisés. Après modification de la plupart des paramètres de recherche (notamment le nombre minimal et maximal de caractères), recréez l’index pour qu’il les prenne en compte.',
+	'ACP_SEARCH_INDEX_EXPLAIN'    => 'Depuis cette page, vous pouvez gérer les index des méthodes d’indexation de la recherche. Le moteur de recherche n’utilise qu’une seule méthode à la fois ; supprimez les index inutilisés. Après la modification de certains paramètres de recherche (notamment le nombre minimal et maximal de caractères), il peut être utile de recréer l’index pour qu’il les prenne en compte.',
 	'ACP_SEARCH_SETTINGS_EXPLAIN' => 'Depuis cette page, vous pouvez définir la méthode d’indexation utilisée lors de l’indexation des messages et de l’exécution des recherches. Plusieurs options influent sur la fréquence de ces opérations. Certains paramètres sont communs à toutes les méthodes d’indexation.',
 
 	'COMMON_WORD_THRESHOLD'           => 'Seuil de mot commun',
@@ -69,8 +69,8 @@ $lang = array_merge($lang, [
 	'FULLTEXT_POSTGRES_MAX_WORD_LEN'          => 'Longueur maximale des mots-clés',
 	'FULLTEXT_POSTGRES_VERSION_CHECK_EXPLAIN' => 'Cette méthode d’indexation nécessite PostgreSQL 8.3 ou une version plus récente.',
 	'FULLTEXT_POSTGRES_TS_NAME_EXPLAIN'       => 'Le profil de configuration de la recherche de texte détermine l’analyseur syntaxique et le dictionnaire.',
-	'FULLTEXT_POSTGRES_MIN_WORD_LEN_EXPLAIN'  => 'Les mots contenant au moins ce nombre de caractères seront indexés.',
-	'FULLTEXT_POSTGRES_MAX_WORD_LEN_EXPLAIN'  => 'Les mots ne dépassant pas ce nombre de caractères seront indexés.',
+	'FULLTEXT_POSTGRES_MIN_WORD_LEN_EXPLAIN'  => 'Les mots contenant au moins ce nombre de caractères seront pris en compte dans la requête envoyée à la base de données.',
+	'FULLTEXT_POSTGRES_MAX_WORD_LEN_EXPLAIN'  => 'Les mots ne dépassant pas ce nombre de caractères seront pris en compte dans la requête envoyée à la base de données.',
 
 	'FULLTEXT_SPHINX_CONFIGURE'                 => 'Configurez les paramètres suivants pour générer le fichier de configuration de Sphinx.',
 	'FULLTEXT_SPHINX_DATA_PATH'                 => 'Chemin vers le répertoire de données',
@@ -86,14 +86,14 @@ $lang = array_merge($lang, [
 	'FULLTEXT_SPHINX_WRONG_DATABASE'            => 'La recherche Sphinx pour phpBB ne fonctionne qu’avec MySQL et PostgreSQL.',
 	'FULLTEXT_SPHINX_CONFIG_FILE'               => 'Fichier de configuration de Sphinx',
 	'FULLTEXT_SPHINX_CONFIG_FILE_EXPLAIN'       => 'Le contenu du fichier de configuration de Sphinx. Ce contenu doit être retranscrit dans le fichier « sphinx.conf » utilisé par le démon de recherche Sphinx. Remplacez les marques substitutives « [dbuser] » et « [dbpassword] » par vos identifiants de base de données.',
-	'FULLTEXT_SPHINX_NO_CONFIG_DATA'            => 'Le chemin vers le répertoire de données Sphinx n’a pas été renseigné. Indiquez-le et soumettez le formulaire pour générer le fichier de configuration.',
+	'FULLTEXT_SPHINX_NO_CONFIG_DATA'            => 'Le chemin vers le répertoire de données Sphinx n’a pas été renseigné. Indiquez-le et validez le formulaire pour générer le fichier de configuration.',
 
 	'GENERAL_SEARCH_SETTINGS' => 'Paramètres généraux de la recherche',
 	'GO_TO_SEARCH_INDEX'      => 'Aller sur la page d’index de la recherche',
 
 	'INDEX_STATS'                  => 'Statistiques de l’index',
 	'INDEXING_IN_PROGRESS'         => 'Indexation en cours…',
-	'INDEXING_IN_PROGRESS_EXPLAIN' => 'La méthode d’indexation de la recherche est actuellement en train d’indexer tous les messages du forum. Ce processus peut prendre un certain temps selon la taille de votre forum.',
+	'INDEXING_IN_PROGRESS_EXPLAIN' => 'La méthode d’indexation de la recherche est actuellement en train d’indexer tous les messages du forum. Ce processus peut durer de quelques minutes à quelques heures selon la taille de votre forum.',
 
 	'LIMIT_SEARCH_LOAD'         => 'Limite de la charge du système de la page de recherche',
 	'LIMIT_SEARCH_LOAD_EXPLAIN' => 'Si la charge du système dépasse cette valeur durant une minute, la page de recherche sera automatiquement désactivée. Une valeur de « 1.0 » correspond à 100 % de l’utilisation d’un processeur. Cette fonctionnalité ne fonctionne que sur les serveurs basés sur UNIX.',
@@ -109,7 +109,7 @@ $lang = array_merge($lang, [
 
 	'PROGRESS_BAR' => 'Barre de progression',
 
-	'SEARCH_GUEST_INTERVAL'             => 'Intervalle d’affluence de la recherche des invités',
+	'SEARCH_GUEST_INTERVAL'             => 'Intervalle entre deux recherches des invités',
 	'SEARCH_GUEST_INTERVAL_EXPLAIN'     => 'Délai (en secondes) avant qu’un invité puisse effectuer une nouvelle recherche. Si un invité est en train de chercher, les autres invités doivent patienter ce délai avant de pouvoir lancer leur propre recherche.',
 	'SEARCH_INDEX_CREATE_REDIRECT'      => [
 		1 => 'Tous les messages allant jusqu’au message dont l’identifiant est %2$d sont désormais indexés, dont %1$d message pour cette étape.',
@@ -130,13 +130,13 @@ $lang = array_merge($lang, [
 	'SEARCH_INDEX_CREATED'              => 'Tous les messages ont été indexés dans la base de données du forum.',
 	'SEARCH_INDEX_PROGRESS'             => 'Effectué : %1$d | En attente : %2$d | Total : %3$d',
 	'SEARCH_INDEX_REMOVED'              => 'L’index de recherche a été supprimé de cette méthode d’indexation.',
-	'SEARCH_INTERVAL'                   => 'Intervalle d’affluence de la recherche des utilisateurs',
+	'SEARCH_INTERVAL'                   => 'Intervalle entre deux recherches des utilisateurs',
 	'SEARCH_INTERVAL_EXPLAIN'           => 'Délai (en secondes) avant qu’un utilisateur puisse effectuer une nouvelle recherche. L’intervalle est vérifié individuellement pour chaque utilisateur.',
 	'SEARCH_STORE_RESULTS'              => 'Durée de mise en cache des résultats de recherche',
 	'SEARCH_STORE_RESULTS_EXPLAIN'      => 'Le nombre de secondes qui s’écouleront avant que les résultats de recherche mis en cache soient supprimés. Réglez cette valeur sur « 0 » pour ne pas mettre en cache les résultats de recherche.',
 	'SEARCH_TYPE'                       => 'Méthode d’indexation de la recherche',
 	'SEARCH_TYPE_EXPLAIN'               => 'Le logiciel phpBB vous permet de choisir la méthode d’indexation qui sera utilisée lors des recherches de texte effectuées dans le contenu des messages. Par défaut, la recherche utilisera la méthode « phpBB Native Fulltext ».',
-	'SWITCHED_SEARCH_BACKEND'           => 'La méthode d’indexation a été modifiée. Recréez désormais l’index.',
+	'SWITCHED_SEARCH_BACKEND'           => 'La méthode d’indexation a été modifiée. Assurez-vous qu’un index existe pour la méthode choisie.',
 
 	'TOTAL_WORDS'   => 'Nombre total de mots indexés',
 	'TOTAL_MATCHES' => 'Nombre total de relations entre mots et messages indexées',

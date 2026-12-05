@@ -65,8 +65,8 @@ $lang = array_merge($lang, [
 	'FORK_TOPIC'         => 'Copier le sujet',
 	'FULL_EDITOR'        => 'Éditeur avancé et prévisualisation',
 
-	'LINKAGE_FORBIDDEN'  => 'Vous n’avez pas l’autorisation de consulter, télécharger ou insérer des liens vers ce site.',
-	'LOGIN_NOTIFY_TOPIC' => 'Vous avez reçu une notification concernant un message de ce sujet. Connectez-vous pour le consulter.',
+	'LINKAGE_FORBIDDEN'  => 'Vous n’avez pas l’autorisation de consulter, télécharger ou insérer des liens vers ou depuis ce site.',
+	'LOGIN_NOTIFY_TOPIC' => 'Vous avez reçu une notification concernant ce sujet. Connectez-vous pour le consulter.',
 	'LOGIN_VIEWTOPIC'    => 'Connectez-vous ou créez un compte pour consulter ce sujet.',
 
 	'MAKE_ANNOUNCE'      => 'Transformer en annonce',

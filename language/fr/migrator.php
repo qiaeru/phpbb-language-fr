@@ -37,7 +37,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
-	'CONFIG_NOT_EXIST' => 'La configuration « %s » est introuvable.',
+	'CONFIG_NOT_EXIST' => 'Le paramètre de configuration « %s » est introuvable.',
 
 	'GROUP_NOT_EXIST' => 'Le groupe « %s » est introuvable.',
 
@@ -71,7 +71,7 @@ $lang = array_merge($lang, [
 	'MODULE_ERROR'               => 'La création d’un module a échoué : %s',
 	'MODULE_EXISTS'              => 'Le module « %s » existe déjà',
 	'MODULE_EXIST_MULTIPLE'      => 'Plusieurs modules portant ce nom de langue existent déjà dans le module parent « %s ». Essayez d’utiliser les clés « Before » (avant) et « After » (après) pour positionner le module.',
-	'MODULE_INFO_FILE_NOT_EXIST' => 'Un fichier d’information du module est manquant : %2$s',
+	'MODULE_INFO_FILE_NOT_EXIST' => 'Un fichier d’information de module nécessaire est manquant : %2$s',
 	'MODULE_NOT_EXIST'           => 'Un module nécessaire est manquant : %s',
 
 	'PARENT_MODULE_FIND_ERROR' => 'Impossible de déterminer l’identifiant du module parent « %s »',

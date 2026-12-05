@@ -95,7 +95,7 @@ $lang = array_merge($lang, [
 	'CLI_DESCRIPTION_UPDATE_CHECK_OPTION_CACHE'     => 'Exécute la commande de vérification avec le cache.',
 	'CLI_DESCRIPTION_UPDATE_CHECK_OPTION_STABILITY' => 'Exécute la commande en ne vérifiant que les versions stables ou instables.',
 
-	'CLI_DESCRIPTION_UPDATE_HASH_BCRYPT' => 'Met à jour les hachages des mots de passe obsolètes pour les encoder avec « bcrypt ».',
+	'CLI_DESCRIPTION_UPDATE_HASH_BCRYPT' => 'Met à jour les hachages obsolètes des mots de passe avec « bcrypt ».',
 
 	'CLI_ERROR_INVALID_STABILITY' => '« %s » doit être réglé sur « stable » ou « unstable ».',
 
@@ -135,7 +135,7 @@ $lang = array_merge($lang, [
 	'CLI_EXTENSIONS_ENABLED'        => 'Activée',
 
 	'CLI_FIXUP_FIX_LEFT_RIGHT_IDS_SUCCESS'     => 'L’arborescence des forums et des modules a été réparée.',
-	'CLI_FIXUP_UPDATE_HASH_BCRYPT_SUCCESS'     => 'Les hachages des mots de passe obsolètes ont été encodés avec « bcrypt ».',
+	'CLI_FIXUP_UPDATE_HASH_BCRYPT_SUCCESS'     => 'Les hachages obsolètes des mots de passe ont été mis à jour avec « bcrypt ».',
 
 	'CLI_MIGRATION_NAME'            => 'Nom de la migration, espace de noms inclus (utilisez des barres obliques au lieu des barres obliques inversées pour éviter les problèmes).',
 	'CLI_MIGRATIONS_AVAILABLE'      => 'Migrations disponibles',

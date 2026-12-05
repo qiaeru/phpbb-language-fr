@@ -47,7 +47,7 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_INCORRECT'               => 'La vérification a échoué.',
 	'RECAPTCHA_NOSCRIPT'                => 'Activez JavaScript dans votre navigateur pour charger le formulaire.',
 	'RECAPTCHA_NOT_AVAILABLE'           => 'Vous devez créer un compte sur <a href="https://www.google.com/recaptcha">le site web de reCAPTCHA</a> (en anglais) pour utiliser reCAPTCHA.',
-	'RECAPTCHA_INVISIBLE'               => 'Ce CAPTCHA est invisible. Pour vérifier qu’il fonctionne, une petite icône doit apparaître dans le coin inférieur droit de la page.',
+	'RECAPTCHA_INVISIBLE'               => 'Ce CAPTCHA est invisible. Pour vérifier qu’il fonctionne, une petite icône devrait apparaître dans le coin inférieur droit de la page.',
 	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS' => 'Vous avez dépassé le nombre maximum de tentatives de connexion.<br>En plus du nom d’utilisateur et du mot de passe, reCAPTCHA v3 invisible sera utilisé pour authentifier votre session.',
 
 	'RECAPTCHA_PUBLIC'             => 'Clé du site',
@@ -74,5 +74,5 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_THRESHOLD_REPORT'          => 'Seuil de signalement',
 	'RECAPTCHA_V3_THRESHOLDS'                => 'Seuils',
 	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'        => 'reCAPTCHA v3 renvoie un score (<samp>1.0</samp> indique très probablement une bonne interaction, <samp>0.0</samp> très probablement un robot). Configurez ici le score minimum par action.',
-	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'      => 'reCAPTCHA v3 a besoin de connaître la méthode disponible pour vérifier la requête.',
+	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'      => 'reCAPTCHA v3 a besoin de savoir quelle méthode disponible vous souhaitez utiliser pour vérifier la requête.',
 ]);

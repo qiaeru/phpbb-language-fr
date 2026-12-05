@@ -2,7 +2,7 @@ Subject: Citation dans « {TOPIC_TITLE} »
 
 Bonjour {USERNAME},
 
-« {AUTHOR_NAME} » vous a cité dans le sujet « {TOPIC_TITLE} » sur « {SITENAME} ».
+« {AUTHOR_NAME} » a cité votre message dans le sujet « {TOPIC_TITLE} » sur « {SITENAME} ».
 
 Pour consulter le message cité, cliquez sur le lien suivant :
 {U_VIEW_POST}
@@ -13,7 +13,7 @@ Pour consulter le sujet, cliquez sur le lien suivant :
 Pour consulter le forum, cliquez sur le lien suivant :
 {U_FORUM}
 
-Pour ne plus recevoir de notifications lorsqu’un utilisateur vous cite, configurez vos paramètres de notification depuis le lien suivant :
+Pour ne plus recevoir de notifications lorsqu’une réponse cite votre message, configurez vos paramètres de notification depuis le lien suivant :
 {U_NOTIFICATION_SETTINGS}
 
 {EMAIL_SIG}

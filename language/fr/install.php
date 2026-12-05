@@ -56,7 +56,7 @@ $lang = array_merge($lang, [
 
 	// Install page
 	'INSTALL_INTRO'      => 'Bienvenue sur l’assistant d’installation',
-	'INSTALL_INTRO_BODY' => 'Cet assistant va vous permettre d’installer phpBB 3.3 sur votre serveur.</p><p>Avant de continuer, assurez-vous d’avoir à disposition les informations de votre base de données. Si vous ne les connaissez pas, demandez-les à votre hébergeur. Vous aurez besoin des informations suivantes :</p> <ul> <li>Le type de votre base de données.</li> <li>Le nom d’hôte du serveur de votre base de données ou le DSN (l’adresse du serveur de votre base de données).</li> <li>Le port du serveur de votre base de données (facultatif dans la plupart des cas).</li> <li>Le nom de votre base de données.</li> <li>Le nom d’utilisateur et le mot de passe de votre base de données (qui permettent de vous connecter pour y accéder).</li> </ul> <p><strong>Attention :</strong> si vous installez avec SQLite, saisissez le chemin complet vers le fichier de votre base de données dans le champ DSN, et laissez les champs « nom d’utilisateur » et « mot de passe » vides. Pour des raisons de sécurité, assurez-vous que ce fichier n’est pas accessible publiquement sur le web.</p> <p>phpBB 3.3 est compatible avec les bases de données suivantes :</p> <ul> <li>MySQL 4.1.3 ou plus (MySQLi obligatoire) ;</li> <li>PostgreSQL 8.3 ou plus ;</li> <li>SQLite 3.6.15 ou plus ;</li> <li>MS SQL Server 2000 ou plus (directement ou via ODBC) ;</li> <li>MS SQL Server 2005 ou plus (en natif) ;</li> <li>Oracle.</li> </ul> <p>Seules les bases de données compatibles avec votre serveur seront proposées.',
+	'INSTALL_INTRO_BODY' => 'Cet assistant va vous permettre d’installer phpBB 3.3 sur votre serveur.</p><p>Avant de continuer, assurez-vous d’avoir à disposition les informations de votre base de données. Si vous ne les connaissez pas, demandez-les à votre hébergeur : vous ne pourrez pas continuer sans elles. Vous aurez besoin des informations suivantes :</p> <ul> <li>Le type de votre base de données.</li> <li>Le nom d’hôte du serveur de votre base de données ou le DSN (l’adresse du serveur de votre base de données).</li> <li>Le port du serveur de votre base de données (facultatif dans la plupart des cas).</li> <li>Le nom de votre base de données.</li> <li>Le nom d’utilisateur et le mot de passe de votre base de données (qui permettent de vous connecter pour y accéder).</li> </ul> <p><strong>Attention :</strong> si vous installez avec SQLite, saisissez le chemin complet vers le fichier de votre base de données dans le champ DSN, et laissez les champs « nom d’utilisateur » et « mot de passe » vides. Pour des raisons de sécurité, assurez-vous que ce fichier n’est pas accessible publiquement sur le web.</p> <p>phpBB 3.3 est compatible avec les bases de données suivantes :</p> <ul> <li>MySQL 4.1.3 ou plus (MySQLi obligatoire) ;</li> <li>PostgreSQL 8.3 ou plus ;</li> <li>SQLite 3.6.15 ou plus ;</li> <li>MS SQL Server 2000 ou plus (directement ou via ODBC) ;</li> <li>MS SQL Server 2005 ou plus (en natif) ;</li> <li>Oracle.</li> </ul> <p>Seules les bases de données compatibles avec votre serveur seront proposées.',
 
 	'ACP_LINK' => 'Me rendre sur <a href="%1$s">le PCA</a>',
 
@@ -225,7 +225,7 @@ L’équipe du forum.',
 	'FORUMS_TEST_FORUM_TITLE' => 'Votre premier forum',
 
 	'RANKS_SITE_ADMIN_TITLE' => 'Administrateur',
-	'REPORT_WAREZ'           => 'Le message signalé contient du contenu portant atteinte au droit d’auteur, au droit des marques, au secret industriel ou à d’autres législations.',
+	'REPORT_WAREZ'           => 'Le message signalé contient des liens vers des logiciels illégaux ou piratés.',
 	'REPORT_SPAM'            => 'Le message signalé contient du contenu publicitaire indésirable dont le but est de promouvoir une marque, un produit, une entreprise ou un site web.',
 	'REPORT_OFF_TOPIC'       => 'Le message signalé est hors sujet.',
 	'REPORT_OTHER'           => 'Le message signalé ne correspond à aucune catégorie. Utilisez le champ d’information complémentaire.',
@@ -327,7 +327,7 @@ $lang = array_merge($lang, [
 // Common updater messages
 $lang = array_merge($lang, [
 	'UPDATE_INSTALLATION'         => 'Mettre à jour phpBB',
-	'UPDATE_INSTALLATION_EXPLAIN' => 'Cet assistant vous permet de mettre à jour le logiciel de votre forum vers la dernière version stable.<br>Pendant le processus, l’intégralité de vos fichiers est vérifiée. Vous pourrez prévisualiser toutes les différences et tous les fichiers avant d’exécuter la mise à jour.<br><br>Le fichier de mise à jour peut être généré de deux manières.</p><h2>Mise à jour manuelle</h2><p>Cette mise à jour vous permet de ne télécharger que les fichiers modifiés, sans perdre vos personnalisations. Après avoir téléchargé l’archive, mettez les fichiers en place manuellement à leur emplacement respectif, sous la racine de votre forum. Une fois la mise à jour terminée, vous pourrez relancer la vérification des fichiers pour confirmer leur bon emplacement.</p><h2>Mise à jour automatique par FTP</h2><p>Cette mise à jour est similaire à la précédente, mais ne nécessite pas de télécharger ni de transférer les fichiers manuellement : tout est automatique. Munissez-vous des informations de connexion FTP, qui vous seront demandées. Une fois la mise à jour terminée, la vérification des fichiers s’affichera pour confirmer le bon déroulement.<br><br>',
+	'UPDATE_INSTALLATION_EXPLAIN' => 'Cet assistant vous permet de mettre à jour le logiciel de votre forum vers la dernière version stable.<br>Pendant le processus, l’intégralité de vos fichiers est vérifiée. Vous pourrez prévisualiser toutes les différences et tous les fichiers avant d’exécuter la mise à jour.<br><br>La mise à jour des fichiers peut s’effectuer de deux manières.</p><h2>Mise à jour manuelle</h2><p>Cette mise à jour vous permet de ne télécharger que les fichiers modifiés, sans perdre vos personnalisations. Après avoir téléchargé l’archive, mettez les fichiers en place manuellement à leur emplacement respectif, sous la racine de votre forum. Une fois la mise à jour terminée, vous pourrez relancer la vérification des fichiers pour confirmer leur bon emplacement.</p><h2>Mise à jour automatique par FTP</h2><p>Cette mise à jour est similaire à la précédente, mais ne nécessite pas de télécharger ni de transférer les fichiers manuellement : tout est automatique. Munissez-vous des informations de connexion FTP, qui vous seront demandées. Une fois la mise à jour terminée, la vérification des fichiers s’affichera pour confirmer le bon déroulement.<br><br>',
 	'UPDATE_INSTRUCTIONS'         => '
 
 		<h1>Annonce de sortie</h1>
@@ -452,7 +452,7 @@ $lang = array_merge($lang, [
 	// File updater
 	'UPDATE_UPDATING_FILES' => 'Mise à jour des fichiers',
 
-	'UPDATE_FILE_UPDATER_HAS_FAILED'   => 'L’assistant de mise à jour des fichiers « %1$s » a échoué. La méthode « %2$s » sera essayée à la place.',
+	'UPDATE_FILE_UPDATER_HAS_FAILED'   => 'L’assistant de mise à jour des fichiers « %1$s » a échoué. L’assistant d’installation essaiera à la place la méthode « %2$s ».',
 	'UPDATE_FILE_UPDATERS_HAVE_FAILED' => 'L’assistant de mise à jour des fichiers a échoué. Aucune autre méthode de secours n’est disponible.',
 
 	'UPDATE_CONTINUE_UPDATE_PROCESS' => 'Continuer la mise à jour',
@@ -537,10 +537,10 @@ $lang = array_merge($lang, [
 	'SYNC_POST_COUNT_ID'       => 'Synchronisation de post_counts à partir de « entry » %1$s vers %2$s.',
 	'SYNC_TOPICS'              => 'Démarrage de la synchronisation des sujets',
 	'SYNC_TOPIC_ID'            => 'Synchronisation des sujets à partir de « topic_id » %1$s vers %2$s.',
-	'PROCESS_LAST'             => 'Traitement des dernières opérations',
+	'PROCESS_LAST'             => 'Traitement des dernières requêtes',
 	'UPDATE_TOPICS_POSTED'     => 'Génération des informations de publication des sujets',
 	'UPDATE_TOPICS_POSTED_ERR' => 'La génération des informations de publication des sujets a échoué. Vous pouvez relancer cette étape depuis le panneau de contrôle d’administration une fois la conversion terminée.',
-	'CONTINUE_LAST'            => 'Continuer les dernières opérations',
+	'CONTINUE_LAST'            => 'Continuer les dernières requêtes',
 	'CLEAN_VERIFY'             => 'Nettoyage et vérification de la structure finale',
 	'NOT_UNDERSTAND'           => 'Impossible d’interpréter %s #%d, table %s (« %s »)',
 	'NAMING_CONFLICT'          => 'Conflit d’appellation : « %s » et « %s » sont tous deux des alias.<br><br>%s',
@@ -554,7 +554,7 @@ $lang = array_merge($lang, [
 	'COLLIDING_USERNAMES_FOUND'      => 'Des noms d’utilisateurs en conflit ont été trouvés sur votre ancien forum. Pour terminer la conversion, supprimez ou renommez ces utilisateurs pour qu’il n’y ait qu’un seul utilisateur par nom d’utilisateur propre.',
 	'CONV_ERR_FATAL'                 => 'Erreur fatale de conversion',
 	'CONV_ERROR_ATTACH_FTP_DIR'      => 'Le transfert de pièces jointes par FTP est activé sur l’ancien forum. Désactivez cette option, vérifiez qu’un répertoire d’import valide est défini et copiez-y toutes les pièces jointes (le répertoire doit être accessible sur le web), puis relancez le convertisseur.',
-	'CONV_ERROR_CONFIG_EMPTY'        => 'Aucune information de configuration n’est disponible pour ce convertisseur.',
+	'CONV_ERROR_CONFIG_EMPTY'        => 'Aucune information de configuration n’est disponible pour la conversion.',
 	'CONV_ERROR_FORUM_ACCESS'        => 'Impossible d’obtenir les informations d’accès au forum.',
 	'CONV_ERROR_GET_CATEGORIES'      => 'Impossible d’obtenir les catégories.',
 	'CONV_ERROR_GET_CONFIG'          => 'Impossible de récupérer la configuration de votre forum.',
@@ -578,8 +578,8 @@ $lang = array_merge($lang, [
 	'CONV_ERROR_REPLACE_FORUM'       => 'Impossible d’insérer le nouveau forum en remplacement de l’ancien forum.',
 	'CONV_ERROR_USER_ACCESS'         => 'Impossible d’obtenir les informations d’authentification de l’utilisateur.',
 	'CONV_ERROR_WRONG_GROUP'         => 'Définition de groupe incorrecte : « %1$s » dans « %2$s ».',
-	'CONV_OPTIONS_BODY'              => 'Cette page collecte les informations nécessaires à l’accès au forum source. Saisissez les informations de connexion à la base de données de votre ancien forum. Le convertisseur ne modifie rien dans cette base de données. Le forum source doit être désactivé pour permettre une conversion complète.',
+	'CONV_OPTIONS_BODY'              => 'Cette page collecte les informations nécessaires à l’accès au forum source. Saisissez les informations de connexion à la base de données de votre ancien forum. Le convertisseur ne modifie rien dans cette base de données. Le forum source doit être désactivé pour permettre une conversion cohérente.',
 	'CONV_SAVED_MESSAGES'            => 'Messages enregistrés',
 
-	'PRE_CONVERT_COMPLETE' => 'Toutes les étapes de pré-conversion sont terminées. Vous pouvez maintenant lancer la conversion proprement dite. Notez que certaines opérations devront être effectuées ou ajustées manuellement. Après la conversion, vérifiez en particulier les permissions assignées, reconstruisez l’index de recherche (qui n’est pas converti) et vérifiez que les fichiers (avatars, émoticônes, etc.) ont été correctement copiés.',
+	'PRE_CONVERT_COMPLETE' => 'Toutes les étapes de pré-conversion sont terminées. Vous pouvez maintenant lancer la conversion proprement dite. Notez que vous devrez peut-être effectuer ou ajuster certaines opérations manuellement. Après la conversion, vérifiez en particulier les permissions assignées, reconstruisez l’index de recherche (qui n’est pas converti) et vérifiez que les fichiers (avatars, émoticônes, etc.) ont été correctement copiés.',
 ]);

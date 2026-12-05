@@ -14,6 +14,6 @@ Lien du forum : {U_BOARD}
 
 Vous trouverez des informations utiles sur le logiciel phpBB dans le répertoire « docs/ » de votre installation et sur notre page d’assistance : https://www.phpbb.com/support/ (en anglais)
 
-Pour garantir la sécurité de votre forum, nous vous recommandons fortement de le maintenir à jour avec la dernière version stable du logiciel. Pour votre confort, une liste de diffusion est disponible à la page référencée ci-dessus.
+Pour garantir la sécurité de votre forum, nous vous recommandons fortement de le maintenir à jour avec la dernière version stable du logiciel. Pour votre confort, une liste de diffusion est disponible sur la page mentionnée ci-dessus.
 
 {EMAIL_SIG}
