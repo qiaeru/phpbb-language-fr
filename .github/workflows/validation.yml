@@ -16,6 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
@@ -72,6 +73,7 @@ jobs:
 
   style:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     name: House style
     steps:
       - name: Checkout code
@@ -85,6 +87,7 @@ jobs:
 
   editorconfig:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     name: EditorConfig
     steps:
       - name: Checkout code
