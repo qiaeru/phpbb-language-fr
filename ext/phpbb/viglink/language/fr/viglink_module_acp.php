@@ -49,5 +49,5 @@ $lang = array_merge($lang, [
 	'ACP_VIGLINK_CLAIM'            => 'Récupérer toutes les parts de commissions',
 	'ACP_VIGLINK_CLAIM_EXPLAIN'    => 'Vous pouvez récupérer la totalité des commissions générées par les liens affiliés de votre forum, plutôt que de les reverser au projet phpBB. Pour cela, vous devez disposer d’un compte « VigLink Convert ».',
 	'ACP_VIGLINK_CONVERT_ACCOUNT'  => 'Compte « VigLink Convert »',
-	'ACP_VIGLINK_NO_CONVERT_LINK'  => 'Le lien vers votre compte « VigLink Convert » est introuvable.',
+	'ACP_VIGLINK_NO_CONVERT_LINK'  => 'Impossible de récupérer le lien vers votre compte « VigLink Convert ».',
 ]);
