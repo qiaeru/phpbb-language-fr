@@ -3,7 +3,7 @@
 	"description": "French language pack for phpBB 3.3",
 	"type": "phpbb-language",
 	"homepage": "https://www.phpbb.com/customise/db/translation/french/",
-	"version": "5.1.1",
+	"version": "5.2.0",
 	"license": "GPL-2.0-only",
 	"keywords": ["phpbb", "language", "translation", "french", "francais", "fr"],
 	"authors": [
