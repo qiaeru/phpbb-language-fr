@@ -180,6 +180,7 @@ $lang = array_merge($lang, [
 	'CONFIRM_CODE'          => 'Code de confirmation',
 	'CONFIRM_CODE_EXPLAIN'  => 'Saisissez le code affiché. La casse est ignorée.',
 	'CONFIRM_CODE_WRONG'    => 'Le code de confirmation est incorrect.',
+	'CONFIRM_EXPIRED'       => 'Cette confirmation a expiré. Confirmez à nouveau.<br><br>%s',
 	'CONFIRM_OPERATION'     => 'Voulez-vous vraiment effectuer cette opération ?',
 	'CONFIRM_AVATAR_DELETE' => 'Voulez-vous vraiment supprimer cet avatar ?',
 	'CONGRATULATIONS'       => 'Félicitations à',

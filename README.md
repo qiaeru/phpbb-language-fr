@@ -8,7 +8,7 @@ Ce pack traduit en français le logiciel de forum phpBB 3.3.
 
 Cette version prend en charge :
 
-- [phpBB 3.3.19](https://github.com/phpbb/phpbb/releases/tag/release-3.3.19)
+- [phpBB 3.3.20](https://github.com/phpbb/phpbb/releases/tag/release-3.3.20)
   - Extension intégrée :
     - [VigLink](https://github.com/phpbb-extensions/viglink)
 

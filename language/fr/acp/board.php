@@ -355,7 +355,8 @@ $lang = array_merge($lang, [
 	'COOKIE_DOMAIN'                => 'Domaine du cookie',
 	'COOKIE_DOMAIN_EXPLAIN'        => 'Dans la plupart des cas, le domaine du cookie est facultatif. Laissez ce champ vide si vous avez des doutes.<br><br>Cependant, si votre forum est intégré à un autre logiciel ou est hébergé sur plusieurs domaines, vous devrez alors déterminer le domaine du cookie. Si vous avez des domaines tels que « exemple.com » et « forums.exemple.com », ou encore « forums.exemple.com » et « blog.exemple.com », supprimez les sous-domaines pour ne conserver que le domaine commun, tel que « exemple.com ». Il vous suffit alors d’ajouter un point avant ce domaine commun, et le domaine du cookie ressemblera alors à « .exemple.com » (notez le point au début).',
 	'COOKIE_NAME'                  => 'Nom du cookie',
-	'COOKIE_NAME_EXPLAIN'          => 'Le choix du nom est libre, essayez d’être original. À chaque modification des paramètres du cookie, il est recommandé de changer aussi son nom.',
+	'COOKIE_NAME_EXPLAIN'          => 'Le nom est libre, de préférence original. Il ne peut contenir que des caractères alphanumériques, des tirets bas (_) et des tirets (-). À chaque modification des paramètres du cookie, il est recommandé de changer aussi son nom.',
+	'COOKIE_NAME_INVALID'          => 'Le nom du cookie ne peut contenir que des caractères alphanumériques, des tirets bas (_) et des tirets (-).',
 	'COOKIE_NOTICE'                => 'Information sur les cookies',
 	'COOKIE_NOTICE_EXPLAIN'        => 'Si cette option est activée, une information concernant l’utilisation des cookies sera affichée aux utilisateurs lors de leur navigation sur votre forum. Cette information peut être exigée par la loi selon le contenu de votre forum et les extensions activées.',
 	'COOKIE_PATH'                  => 'Chemin du cookie',
@@ -445,7 +446,7 @@ $lang = array_merge($lang, [
 	'AUTH_PROVIDER_OAUTH_TITLE'                 => 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'                => 'Secret',
 
-	'APACHE_SETUP_BEFORE_USE' => 'Vous devez configurer l’authentification par Apache avant de pouvoir faire fonctionner phpBB sous cette méthode d’authentification. Le nom d’utilisateur que vous utilisez pour vous authentifier par Apache doit être identique à votre nom d’utilisateur sur le forum. L’authentification par Apache ne doit être utilisée qu’avec « mod_php » (et non avec une version CGI).',
+	'APACHE_SETUP_BEFORE_USE' => 'Vous devez configurer l’authentification par le serveur web avant de passer phpBB à cette méthode d’authentification. Le serveur web doit transmettre le nom d’utilisateur authentifié dans REMOTE_USER et protéger l’ensemble du forum. Le nom d’utilisateur que vous utilisez pour l’authentification par le serveur web doit être identique à votre nom d’utilisateur sur le forum.',
 
 	'LDAP'                         => 'LDAP',
 	'LDAP_DN'                      => '« dn » de base LDAP',
